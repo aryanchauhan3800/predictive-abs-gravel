@@ -4,11 +4,18 @@
 
 [Results by experiment](docs/results.md) · [Theory and equations](docs/methods.md) · [Run or verify](docs/reproduce.md) · [Research literature](docs/literature.md) · [Final notebook](notebooks/m74-uncertainty-aware-braking.ipynb)
 
+[**▶ Watch the 42-second demo**](https://raw.githubusercontent.com/aryanchauhan3800/predictive-abs-gravel/main/docs/media/braking.mp4) · 1080p MP4 · [Transcript and replay data](docs/media/README.md)
+
+<a href="https://raw.githubusercontent.com/aryanchauhan3800/predictive-abs-gravel/main/docs/media/braking.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/poster.jpg">
+    <img src="docs/media/braking.webp" width="960" alt="Watch the replay of reactive ABS and M7.4 on the same simulated gravel road, followed by results from 1,044 roads.">
+  </picture>
+</a>
+
 At 36 km/h, a car travels five metres in half a second. This project asks what an anti-lock braking system (ABS) should do with that much warning when the road changes from asphalt to loose gravel. It combines RGB and LiDAR terrain segmentation, friction prediction from previous drives, and a controller that can decline a preview adjustment.
 
 **The strongest finding was a reduction in large stopping-distance setbacks.** Adding an explicit penalty for that outcome reduced their frequency from **8.26% to 4.72%** in the same adaptive controller. A setback means finishing more than 10 cm beyond the matched reactive ABS stop. The mean stopping-distance gain against reactive ABS was much smaller at **2.56 cm (0.21%)**.
-
-![Five controllers compared by mean distance, peak slip and frequency of stopping over 10 cm beyond reactive ABS.](docs/figures/overview.svg)
 
 **Evidence boundary.** The terrain scores come from real GOOSE camera and LiDAR recordings. Road layouts, friction, tyre response, prior visits and braking are simulated. The controller and evaluation share one vehicle model. This study cannot establish real-vehicle performance or safety.
 
@@ -42,6 +49,8 @@ The study used 1,024 simulated roads for fitting, 512 for selection and 2,048 fo
 | Large setbacks vs adaptive controller with penalty off | −3.535 pp | [−4.792, −2.431] |
 
 Here pp means percentage points. All five intervals use 10,000 paired bootstrap draws of whole roads with adjustment for the five planned tests. [Primary estimates](results/m74/primary.csv) · [All eight controllers](results/m74/means.csv) · [Sensitivity analysis](results/m74/sensitivity.svg)
+
+![Five controllers compared by mean distance, peak slip and frequency of stopping over 10 cm beyond reactive ABS.](docs/figures/overview.svg)
 
 **Where a simpler method did better.** The 2 m preview had fewer large setbacks (1.57% versus 4.72%). Its mean stopping distance was close to M7.4's, with an exploratory interval spanning zero for the difference. M7.4 reduced peak slip by 5.42 points against that preview. Enabling the penalty raised peak slip by 1.12 points against the same adaptive controller with the penalty off.
 

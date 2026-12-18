@@ -4,9 +4,9 @@
 
 [Results by experiment](docs/results.md) · [Theory and equations](docs/methods.md) · [Run or verify](docs/reproduce.md) · [Research literature](docs/literature.md) · [Final notebook](notebooks/m74-uncertainty-aware-braking.ipynb)
 
-[**▶ Watch the 42-second demo**](https://raw.githubusercontent.com/aryanchauhan3800/predictive-abs-gravel/main/docs/media/braking.mp4) · 1080p MP4 · [Transcript and replay data](docs/media/README.md)
+[**▶ Replay the 42-second demo**](https://github.com/aryanchauhan3800/predictive-abs-gravel/raw/main/docs/media/braking.webp) · [Download 1080p MP4](https://github.com/aryanchauhan3800/predictive-abs-gravel/raw/main/docs/media/braking.mp4) · [Transcript and replay data](docs/media/README.md)
 
-<a href="https://raw.githubusercontent.com/aryanchauhan3800/predictive-abs-gravel/main/docs/media/braking.mp4">
+<a href="https://github.com/aryanchauhan3800/predictive-abs-gravel/raw/main/docs/media/braking.webp">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/poster.jpg">
     <img src="docs/media/braking.webp" width="960" alt="Watch the replay of reactive ABS and M7.4 on the same simulated gravel road, followed by results from 1,044 roads.">

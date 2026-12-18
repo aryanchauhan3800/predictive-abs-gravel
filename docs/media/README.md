@@ -1,6 +1,6 @@
 # Predictive braking on loose gravel
 
-[Open the 42-second video in 1080p](https://raw.githubusercontent.com/aryanchauhan3800/predictive-abs-gravel/main/docs/media/braking.mp4) · [Return to the study](../../README.md)
+[Replay the 42-second demo](https://github.com/aryanchauhan3800/predictive-abs-gravel/raw/main/docs/media/braking.webp) · [Download the 1080p MP4](https://github.com/aryanchauhan3800/predictive-abs-gravel/raw/main/docs/media/braking.mp4) · [Return to the study](../../README.md)
 
 The video is silent. The illustrations show how information flows from terrain recognition to a simulated brake controller. The moving cars show two runs of the same simulated vehicle on the same road.
 

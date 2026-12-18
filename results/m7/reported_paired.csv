@@ -1,0 +1,6 @@
+reference,M63_minus_reference_cm,low95,high95
+reactive_ABS,1.654,1.085,2.213
+gravel_alert,-0.022,-0.259,0.213
+no_memory,0.092,-0.052,0.230
+fixed_memory,-0.001,-0.083,0.088
+threshold_ABS,-373.777,-378.019,-369.626

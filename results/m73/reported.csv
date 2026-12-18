@@ -1,0 +1,10 @@
+change,contrast,delta_cm,adjusted_low,adjusted_high
+perfect_grip_on_alerts,vs_5m,1.571,0.945,2.183
+perfect_edge_detection,vs_5m,-0.975,-2.093,0.189
+perfect_both,vs_5m,-3.104,-4.234,-1.898
+2m,vs_5m,-1.762,-2.906,-0.603
+10m,vs_5m,-0.243,-1.540,1.015
+delay_10ms,change_in_preview_minus_ABS,-0.857,-1.621,-0.129
+delay_20ms,change_in_preview_minus_ABS,-1.965,-3.148,-0.837
+torque_response_10ms,change_in_preview_minus_ABS,0.151,-0.263,0.577
+torque_response_50ms,change_in_preview_minus_ABS,-0.854,-1.495,-0.274

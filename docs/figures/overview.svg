@@ -1,0 +1,45 @@
+<svg viewBox="0 0 1120 470" width="1120" height="470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Stopping distance, wheel slip and longer stops in simulation</title>
+<desc id="desc">The 2 m preview has fewer large overruns. M7.4 has a similar mean distance and lower peak slip. The original 5 m policy minimizes peak slip among the five controllers shown.</desc>
+<rect width="1120" height="470" rx="18" fill="#f5f8fb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" font-size="15" font-weight="700" fill="#026e63" text-anchor="start">M7.4    /    SIMULATION     •     36 KM/H     •     1,044 ROADS</text>
+<text x="34" y="77" font-size="30" font-weight="700" fill="#102841" text-anchor="start">How often did preview braking add more than 10 cm?</text>
+<text x="34" y="107" font-size="17" font-weight="400" fill="#456078" text-anchor="start">Each stop is paired with reactive ABS on the same approach. Lower values are preferable in each column.</text>
+<text x="34" y="155" font-size="17" font-weight="700" fill="#456078" text-anchor="start">Controller</text>
+<text x="342" y="155" font-size="17" font-weight="700" fill="#456078" text-anchor="start">Mean stop</text>
+<text x="525" y="155" font-size="17" font-weight="700" fill="#456078" text-anchor="start">Peak slip</text>
+<text x="691" y="155" font-size="17" font-weight="700" fill="#456078" text-anchor="start">Over 10 cm beyond ABS</text>
+<path d="M34 168 H1085" stroke="#cfdae4" stroke-width="2" stroke-linecap="round"/>
+<text x="34" y="198" font-size="19" font-weight="400" fill="#102841" text-anchor="start">Reactive ABS</text>
+<text x="342" y="198" font-size="19" font-weight="400" fill="#102841" text-anchor="start">12.2169 m</text>
+<text x="525" y="198" font-size="19" font-weight="400" fill="#102841" text-anchor="start">62.54%</text>
+<text x="691" y="198" font-size="17" font-weight="400" fill="#456078" text-anchor="start">Reference</text>
+<text x="34" y="245" font-size="19" font-weight="400" fill="#102841" text-anchor="start">Original 5 m preview</text>
+<text x="342" y="245" font-size="19" font-weight="400" fill="#102841" text-anchor="start">12.2087 m</text>
+<text x="525" y="245" font-size="19" font-weight="400" fill="#102841" text-anchor="start">54.88%</text>
+<path d="M695 239 H983" stroke="#d6e1eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M695 239 H964.7956577266923" stroke="#587795" stroke-width="10" stroke-linecap="round"/>
+<text x="1083" y="245" font-size="19" font-weight="400" fill="#102841" text-anchor="end">11.24%</text>
+<text x="34" y="292" font-size="19" font-weight="400" fill="#102841" text-anchor="start">2 m preview</text>
+<text x="342" y="292" font-size="19" font-weight="400" fill="#102841" text-anchor="start">12.1943 m</text>
+<text x="525" y="292" font-size="19" font-weight="400" fill="#102841" text-anchor="start">62.09%</text>
+<path d="M695 286 H983" stroke="#d6e1eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M695 286 H732.7394636015325" stroke="#587795" stroke-width="10" stroke-linecap="round"/>
+<text x="1083" y="292" font-size="19" font-weight="400" fill="#102841" text-anchor="end">1.57%</text>
+<text x="34" y="339" font-size="19" font-weight="400" fill="#102841" text-anchor="start">Adaptive, penalty off</text>
+<text x="342" y="339" font-size="19" font-weight="400" fill="#102841" text-anchor="start">12.1969 m</text>
+<text x="525" y="339" font-size="19" font-weight="400" fill="#102841" text-anchor="start">55.55%</text>
+<path d="M695 333 H983" stroke="#d6e1eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M695 333 H893.1481481481482" stroke="#587795" stroke-width="10" stroke-linecap="round"/>
+<text x="1083" y="339" font-size="19" font-weight="400" fill="#102841" text-anchor="end">8.26%</text>
+<rect x="19" y="356" width="1082" height="46" rx="6" fill="#d9f2ed"/>
+<text x="34" y="386" font-size="19" font-weight="700" fill="#026e63" text-anchor="start">Adaptive, penalty on</text>
+<text x="342" y="386" font-size="19" font-weight="700" fill="#026e63" text-anchor="start">12.1913 m</text>
+<text x="525" y="386" font-size="19" font-weight="700" fill="#026e63" text-anchor="start">56.67%</text>
+<path d="M695 380 H983" stroke="#d6e1eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M695 380 H808.3141762452108" stroke="#026e63" stroke-width="10" stroke-linecap="round"/>
+<text x="1083" y="386" font-size="19" font-weight="700" fill="#026e63" text-anchor="end">4.72%</text>
+<path d="M34 418 H1085" stroke="#cfdae4" stroke-width="2" stroke-linecap="round"/>
+<text x="34" y="448" font-size="17" font-weight="400" fill="#456078" text-anchor="start">Road-weighted means across four material conditions. The 10 cm threshold is specific to this study.</text>
+</g></svg>

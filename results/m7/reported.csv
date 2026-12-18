@@ -1,0 +1,8 @@
+method,stop_m,time_s,peak_slip_pct,above_30_ms,at_least_95_ms
+reactive_ABS,12.1495,2.484,62.1,119.8,5.6
+gravel_alert,12.1663,2.486,48.1,86.3,1.6
+no_memory,12.1652,2.486,49.3,89.7,1.6
+fixed_memory,12.1661,2.486,48.7,87.7,1.6
+M63,12.1661,2.486,48.8,87.8,1.6
+threshold_ABS,15.9038,3.265,74.4,866.6,9.8
+true_grip_diagnostic,12.1769,2.487,44.7,71.6,1.5

@@ -1,0 +1,116 @@
+bag,size_bytes,recording,partition,candidates,tasks,planned_bytes
+3_Gravel_Forest_Path_Intersection_with_annotations.bag,1220135746,2022-07-27_hoehenkirchner_forst,01-train,4,4,305442845
+1_Gravel_Forest_Path_with_annotations.bag,3394884082,2022-07-27_hoehenkirchner_forst,01-train,7,7,557219901
+0_Gravel_Forest_Path_with_annotations.bag,6847925088,2022-07-27_hoehenkirchner_forst,01-train,10,10,802240886
+5_Gravel_Forest_Path_Country_Road_with_annotations.bag,8110303228,2022-07-27_hoehenkirchner_forst,01-train,13,13,1047304248
+3_Forest_and_Field_Path_to_Highway_Road_with_annotations.bag,10657479064,2022-10-14_hohenbrunn_feldwege_waldwege,01-train,14,13,1161914138
+6_Gravel_Soil_Forest_Path.bag,13216348202,2022-07-27_hoehenkirchner_forst,01-train,1,1,59959175
+12_Asphalt_Town_Roads_with_annotations.bag,15604723331,2023-01-20_aying_mangfall_2,01-train,50,50,4369376964
+1_Asphalt_Path_Field_and_Forest_with_annotations.bag,20107838885,2022-10-14_hohenbrunn_feldwege_waldwege,01-train,13,13,1106237089
+0_Town_Road_to_Field_with_annotations.bag,22992775373,2022-10-14_hohenbrunn_feldwege_waldwege,01-train,20,19,1540092461
+2_Forest_Path_into_Town_with_annotations.bag,32340648400,2022-10-14_hohenbrunn_feldwege_waldwege,01-train,28,28,2464617084
+3_Urban_Roads_with_annotations.bag,503805565,2023-05-24_neubiberg_cloudy,01-train,1,1,65098905
+11_Speedway_with_annotations.bag,541820972,2023-03-03_garching_2,02-val-a,2,2,147387422
+4_Urban_Roads_with_annotations.bag,550940567,2023-05-24_neubiberg_cloudy,01-train,1,1,65110907
+8_Gravel_Path_through_Forest.bag,717744921,,no manifest overlap,0,0,0
+2_Urban_Roads.bag,990600828,2023-05-24_neubiberg_cloudy,missing sensor,1,0,0
+16_Speedway_to_Highway_with_annotations.bag,1172898310,,unavailable on mirror,0,0,0
+0_Campus_Course_wavy_Gravel_Path.bag,1284021261,2023-04-20_campus,04-test,1,1,58459266
+8_Gravel_Forest_Path_with_annotations.bag,1552611399,2023-03-02_garching,03-val-b,3,3,241337746
+9_Gravel_Path_Field_and_Forest_with_Leaves.bag,1607524932,2022-10-12_solalinden_waldwege,04-test,1,1,60470016
+7_Gravel_Asphalt_Forest_Path.bag,1665424258,2022-07-27_hoehenkirchner_forst,01-train,1,1,59955014
+10_wide_Gravel_and_Asphalt_Path_with_annotations.bag,1791677970,2023-03-03_garching_2,02-val-a,7,7,581452695
+4_Path_along_Crop_Fields_and_Forest_with_annotations.bag,1917766443,,unavailable on mirror,0,0,0
+5_Campus_Roads_with_annotations.bag,2481715963,2023-02-23_campus_roads,04-test,14,14,1225496772
+4_Gravel_Road_between_Bushes_with_annotations.bag,3149532089,2023-03-02_garching,03-val-b,8,7,650561312
+6_wet_Asphalt_Road_Urban.bag,4093156335,,unavailable on mirror,0,0,0
+5_Gravel_Forest_Path_with_annotations.bag,4116786285,,unavailable on mirror,0,0,0
+4_Gravel_Forest_Path_with_annotations.bag,4188100412,2023-03-03_garching_2,02-val-a,9,9,747866853
+2_Gravel_Asphalt_Path_with_annotations.bag,4875656795,2023-03-02_garching,03-val-b,11,11,962322677
+7_Gravel_Path_Field_and_Forest_with_Leaves_with_annotations.bag,4962035938,2022-10-12_solalinden_waldwege,04-test,11,11,912893174
+3_Campus_Course_Convoy_with_annotations.bag,4996818601,2023-04-05_flight_with_tiguan,05-location-review,14,13,1144846764
+10_Campus_Soil_Path_with_annotations.bag,5056031698,2022-07-22_flight,05-location-review,10,10,822727026
+2_Campus_Asphalt_Road_with_annotations.bag,5117359502,2023-02-23_campus_roads,04-test,11,11,911297340
+8_Asphalt_Path_surrounded_by_Snow_with_annotations.bag,5196981760,2023-01-20_aying_mangfall_2,01-train,24,22,1944155144
+1_Gravel_Field_Path_with_annotations.bag,5347891677,2023-03-03_garching_2,02-val-a,9,8,689427249
+4_Gravel_Forest_Path_with_Leaves_with_annotations.bag,5399223509,,unavailable on mirror,0,0,0
+7_Downhill_Forest_Path_covered_in_Snow_with_annotations.bag,5545665411,,unavailable on mirror,0,0,0
+1_Campus_Course_Convoy_with_annotations.bag,5578788638,2023-04-05_flight_with_tiguan,05-location-review,6,6,478535571
+6_Gravel_Path_Field_and_Forest_with_annotations.bag,5603880920,2022-10-12_solalinden_waldwege,04-test,9,9,769077078
+3_wet_Asphalt_Campus_and_Urban_with_annotations.bag,5802921538,2023-05-15_neubiberg_rain,05-location-review,11,11,906826562
+2_Campus_Asphalt_Grass_along_Fence_with_annotations.bag,5900562842,2022-07-22_flight,05-location-review,10,10,877149250
+5_Soil_Path_through_Bush_with_annotations.bag,5983001856,,unavailable on mirror,0,0,0
+13_Gravel_Path_along_Grassland_with_annotations.bag,6678249079,,unavailable on mirror,0,0,0
+3_Campus_Roads_and_Paths_with_annotations.bag,7165973345,,unavailable on mirror,0,0,0
+7_Campus_Forest_Path_with_annotations.bag,7296667372,2022-07-22_flight,05-location-review,18,18,1489683653
+6_Campus_Course_Convoy_with_annotations.bag,7318716310,2023-04-05_flight_with_tiguan,05-location-review,27,27,2286734179
+0_Campus_Course_with_annotations.bag,8518405650,2023-04-05_flight_with_tiguan,05-location-review,19,16,1377155040
+6_Gravel_Road_with_annotations.bag,8540000753,,unavailable on mirror,0,0,0
+0_Asphalt_Road_along_Grassland_with_annotations.bag,8929396957,2022-09-14_garching_uebungsplatz,03-val-b,16,16,1352873863
+2_Gravel_Path_through_Bush_with_annotations.bag,9464193926,2022-09-14_garching_uebungsplatz,03-val-b,38,38,3298196147
+11_Uphill_Road_in_Snow_with_annotations.bag,9625693707,,unavailable on mirror,0,0,0
+13_Country_Road_passing_a_Town_with_annotations.bag,10021387596,,unavailable on mirror,0,0,0
+7_wet_Speedway_with_annotations.bag,10253605080,2023-05-15_neubiberg_rain,01-train,14,14,1188048311
+7_Gravel_and_Soil_Path_with_annotations.bag,10711524121,2023-03-03_garching_2,02-val-a,28,28,2435719776
+11_Gravel_path_from_Forest_to_Town_with_annotations.bag,10735828865,,unavailable on mirror,0,0,0
+7_Gravel_Road_between_Trees_with_annotations.bag,10941058489,,unavailable on mirror,0,0,0
+4_Campus_Grass_Gravel_Path_with_annotations.bag,11221026611,2022-07-22_flight,05-location-review,31,31,2612761632
+0_Campus_Asphalt_Road_with_annotations.bag,11290493140,2023-02-23_campus_roads,04-test,9,9,698391665
+1_Campus_Asphalt_Road_with_annotations.bag,11345750242,2023-02-23_campus_roads,04-test,13,12,965857931
+5_Path_along_Crop_Fields_and_Forest_with_annotations.bag,11430369895,,unavailable on mirror,0,0,0
+2_Campus_Course_Convoy_with_annotations.bag,11505408700,2023-04-05_flight_with_tiguan,05-location-review,13,13,1112955654
+5_Campus_Course_Convoy_with_annotations.bag,11604692974,2023-04-05_flight_with_tiguan,05-location-review,20,18,1612731342
+0_Public_Park_along_Field_with_annotations.bag,11631612786,,unavailable on mirror,0,0,0
+4_Campus_Paths_with_annotations.bag,11668152643,2023-02-23_campus_roads,04-test,46,44,3814355734
+5_Suburban_Road_with_annotations.bag,11997402276,,unavailable on mirror,0,0,0
+1_Campus_Grass_along_Fence_with_annotations.bag,12195166387,2022-07-22_flight,05-location-review,31,31,2636953123
+0_Campus_Road.bag,12798309235,,no manifest overlap,0,0,0
+7_Campus_Course_Convoy_with_annotations.bag,12872192781,,unavailable on mirror,0,0,0
+3_wide_Asphalt_Path_along_Grassland_with_annotations.bag,12884730576,,unavailable on mirror,0,0,0
+11_Campus_Urban_with_annotations.bag,12985920406,,unavailable on mirror,0,0,0
+4_Gravel_Path_along_Forest_with_annotations.bag,13011923724,,unavailable on mirror,0,0,0
+8_wet_Speedway_with_annotations.bag,13399985872,,unavailable on mirror,0,0,0
+6_Urban_Roads_and_Speedway_with_annotations.bag,13615110890,,unavailable on mirror,0,0,0
+4_Narrow_Gravel_Path_through_Bush_with_annotations.bag,13790690140,,unavailable on mirror,0,0,0
+8_Urban_and_Campus_with_annotations.bag,14006188886,2023-05-24_neubiberg_cloudy,05-location-review,53,53,4713335301
+3_Gravel_and_Asphalt_Path_with_annotations.bag,14245774981,,unavailable on mirror,0,0,0
+6_Field_Paths_with_annotations.bag,15302733518,,unavailable on mirror,0,0,0
+5_Gravel_Path_bush_Forest_with_annotations.bag,15446687647,2022-09-21_garching_uebungsplatz_2,03-val-b,52,51,4667218210
+1_Soil_Path_along_Bush_with_annotations.bag,15731222709,2022-09-21_garching_uebungsplatz_2,03-val-b,21,21,1885350069
+13_Speedway_through_Forest_with_annotations.bag,16528280532,,unavailable on mirror,0,0,0
+0_wet_Asphalt_Campus_Course_with_annotations.bag,16854354448,2023-05-15_neubiberg_rain,05-location-review,16,16,1263318691
+6_Campus_Forest_Path_with_annotations.bag,17213029306,,unavailable on mirror,0,0,0
+0_Campus_Autumn_Leaves_with_annotations.bag,18246041133,,unavailable on mirror,0,0,0
+12_Campus_Urban_with_annotations.bag,18627782485,2023-04-20_campus,04-test,44,44,3730144357
+3_Asphalt_Road_with_annotations.bag,19252674682,,unavailable on mirror,0,0,0
+12_Path_along_Crop_Fields_with_annotations.bag,19303703206,2022-08-30_siegertsbrunn_feldwege,02-val-a,41,40,3459058486
+5_Campus_Gravel_Road_Grass_Path_with_annotations.bag,19859409965,2022-07-22_flight,05-location-review,53,53,4404427106
+0_Asphalt_and_Gravel_Path_along_Grassland_with_annotations.bag,20882106040,2022-09-21_garching_uebungsplatz_2,03-val-b,44,44,3871473383
+11_Campus_Soil_Path_to_Parking_Lot_with_annotations.bag,22728999346,2022-07-22_flight,05-location-review,48,48,3949526197
+1_Campus_and_City_Road_Autumn_with_annotations.bag,22813853339,,unavailable on mirror,0,0,0
+5_wet_Asphalt_Road_Urban.bag,22830580576,,no manifest overlap,0,0,0
+9_Asphalt_and_Gravel_Road_with_annotations.bag,24194505337,,unavailable on mirror,0,0,0
+1_wet_Asphalt_Campus_Road_with_annotations.bag,24418429487,2023-05-15_neubiberg_rain,05-location-review,39,39,3289977087
+9_Campus_Grass_Path_along_Fence_with_annotations.bag,24858881928,2022-07-22_flight,05-location-review,39,39,3188897122
+3_Campus_Asphalt_Grass_along_Fence_with_annotations.bag,27428989364,,unavailable on mirror,0,0,0
+1_Gravel_Path_through_Bush_with_annotations.bag,29285431410,2022-09-14_garching_uebungsplatz,03-val-b,114,114,9867331603
+2_Gravel_Field_Path_and_Pebble_Pit_with_annotations.bag,29797549396,2023-03-03_garching_2,02-val-a,44,43,3669824614
+7_Speedway_with_annotations.bag,29936364619,,unavailable on mirror,0,0,0
+2_Gravel_Forest_Path_Clearings_with_annotations.bag,31130861923,,unavailable on mirror,0,0,0
+2_Soil_Path_along_Forest.bag,31161732934,,unavailable on mirror,0,0,0
+0_Gravel_Path_with_annotations.bag,32980385957,,unavailable on mirror,0,0,0
+2_Path_along_Crop_Fields_and_Public_Park_with_annotations.bag,33063345314,2022-08-30_siegertsbrunn_feldwege,02-val-a,54,53,4625114587
+11_Gravel_Path_entering_Town_with_annotations.bag,33143439083,2022-08-30_siegertsbrunn_feldwege,02-val-a,76,74,6434239514
+8_Gravel_Path_Field_and_Forest_with_annotations.bag,33456064373,2022-10-12_solalinden_waldwege,04-test,60,60,5211251204
+8_Campus_Cobble_Path_along_Fence_with_annotations.bag,33503322026,2022-07-22_flight,05-location-review,53,53,4376821332
+10_Path_along_Crop_Fields_and_Forest_with_annotations.bag,34938362347,,unavailable on mirror,0,0,0
+7_Gravel_Path_along_Bush_with_annotations.bag,35061990769,2022-09-21_garching_uebungsplatz_2,03-val-b,54,54,4753138411
+2_Asphalt_Path_Public_Park_with_annotations.bag,35111713960,2022-10-12_solalinden_waldwege,04-test,58,58,5016470117
+10_Asphalt_Town_Roads_with_annotations.bag,35787542530,2023-01-20_aying_mangfall_2,01-train,84,83,7161369354
+6_wide_Gravel_Path_through_Bush_with_annotations.bag,36461001087,2022-09-14_garching_uebungsplatz,03-val-b,51,51,4465520241
+6_Grass_Field_with_annotations.bag,38418568358,,unavailable on mirror,0,0,0
+5_Gravel_Road_and_Open_Field_with_annotations.bag,39474373935,2023-03-02_garching,03-val-b,56,56,4948558797
+6_Gravel_Path_towards_Church_with_annotations.bag,41176216396,2022-08-30_siegertsbrunn_feldwege,02-val-a,70,69,5983711473
+3_Gravel_Path_through_Bush_and_Pebbles_with_annotations.bag,46147805511,,unavailable on mirror,0,0,0
+8_Soil_and_Gravel_Path_with_annotations.bag,51757337665,2023-03-03_garching_2,02-val-a,123,123,10651088347
+0_Campus_Soil_Road_with_annotations.bag,76458567588,2022-07-22_flight,05-location-review,30,29,2431365681

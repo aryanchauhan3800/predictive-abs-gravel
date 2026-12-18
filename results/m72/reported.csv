@@ -1,0 +1,6 @@
+method,stop_m,time_s,peak_slip_pct,above_30_ms,at_least_95_ms,grip_MAE
+reactive_ABS,12.1615,2.492,63.96,124.67,6.35,
+Audi_inspired,12.1537,2.491,57.10,110.00,4.20,0.11746
+no_previous_visits,12.1529,2.491,56.57,108.13,4.12,0.10868
+fixed_memory,12.1527,2.491,56.32,107.06,4.12,0.10635
+adaptive_M63,12.1527,2.491,56.32,107.11,4.12,0.10570

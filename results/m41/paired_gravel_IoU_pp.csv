@@ -1,0 +1,13 @@
+reference,paired_seeds,aligned_minus_reference_pp
+M3_raw,3,0.8143
+M3_archive,3,0.8786
+Mean,3,2.3960
+AlignedMean,3,0.6669
+CurrentMLP,3,-0.1122
+GRU,3,0.0093
+Transformer,3,0.1149
+MatchedTransformer,3,0.0039
+AlignedGRU,3,-0.0167
+RepeatCurrent,3,-0.0070
+ReverseHistory,3,0.0004
+RemoveWarp,3,-0.0034

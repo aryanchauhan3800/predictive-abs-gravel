@@ -1,0 +1,13 @@
+case,subset,entries,memory_available,earlier_matched_feedback_any_surface,earlier_matched_feedback_same_predicted_surface,earlier_matched_feedback_true_gravel,no_earlier_matched_gravel
+standard,all,3795,3097,3488,1533,1533,2262
+standard,first,2048,1689,1748,0,0,2048
+standard,repeat,1747,1408,1740,1533,1533,214
+stable,all,3795,3097,3488,1533,1533,2262
+stable,first,2048,1689,1748,0,0,2048
+stable,repeat,1747,1408,1740,1533,1533,214
+independent,all,3795,3097,3488,1533,1533,2262
+independent,first,2048,1689,1748,0,0,2048
+independent,repeat,1747,1408,1740,1533,1533,214
+resurfaced,all,3795,3097,3488,1533,1533,2262
+resurfaced,first,2048,1689,1748,0,0,2048
+resurfaced,repeat,1747,1408,1740,1533,1533,214

@@ -1,0 +1,11 @@
+scenario,terrain_minus_no_memory_MAE,filtered_minus_no_memory_MAE
+standard,-0.005156,-0.002166
+independent,0.002748,0.001501
+stable,-0.014477,-0.006357
+resurfaced,0.003419,0.001694
+dry_to_wet,-0.004648,-0.000925
+plus10m,-0.003199,-0.001480
+minus10m,0.000096,0.000023
+noisy_preview,-0.003510,-0.001424
+one_visit,-0.002351,-0.001110
+cold_start,0,0

@@ -1,0 +1,10 @@
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.svg -text
+*.ipynb -text
+*.zip binary
+src/experiment.py -text
+src/plant.cpp -text

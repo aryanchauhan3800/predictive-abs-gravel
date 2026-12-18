@@ -1,0 +1,4122 @@
+[
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.17226624488830566,
+      "gravel_IoU": 0.5690158605575562,
+      "gravel_recall": 0.8552546501159668,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.15520614385604858,
+      "gravel_IoU": 0.4472454786300659,
+      "gravel_recall": 0.825078010559082,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22682560980319977,
+      "gravel_IoU": 0.6058496832847595,
+      "gravel_recall": 0.7735243439674377,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20704981684684753,
+      "gravel_IoU": 0.5012589693069458,
+      "gravel_recall": 0.7395623326301575,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22772987186908722,
+      "gravel_IoU": 0.608384370803833,
+      "gravel_recall": 0.866000235080719,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2092697024345398,
+      "gravel_IoU": 0.5149733424186707,
+      "gravel_recall": 0.8160793781280518,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.23658277094364166,
+      "gravel_IoU": 0.6414822936058044,
+      "gravel_recall": 0.8315078020095825,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21327880024909973,
+      "gravel_IoU": 0.5480090975761414,
+      "gravel_recall": 0.7714420557022095,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24677030742168427,
+      "gravel_IoU": 0.5802522301673889,
+      "gravel_recall": 0.7231009006500244,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22376200556755066,
+      "gravel_IoU": 0.49728602170944214,
+      "gravel_recall": 0.6532347798347473,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 6,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24364671111106873,
+      "gravel_IoU": 0.6214709281921387,
+      "gravel_recall": 0.8417627811431885,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2238776683807373,
+      "gravel_IoU": 0.5298129320144653,
+      "gravel_recall": 0.7762029767036438,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 7,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2494310438632965,
+      "gravel_IoU": 0.6633760333061218,
+      "gravel_recall": 0.7915815114974976,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22918179631233215,
+      "gravel_IoU": 0.5969232320785522,
+      "gravel_recall": 0.7401591539382935,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24293749034404755,
+      "gravel_IoU": 0.6246012449264526,
+      "gravel_recall": 0.7101404666900635,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22361493110656738,
+      "gravel_IoU": 0.561954140663147,
+      "gravel_recall": 0.645758867263794,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 9,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.25586429238319397,
+      "gravel_IoU": 0.6334442496299744,
+      "gravel_recall": 0.8098514080047607,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23252758383750916,
+      "gravel_IoU": 0.5511807203292847,
+      "gravel_recall": 0.7562567591667175,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24900338053703308,
+      "gravel_IoU": 0.6484591364860535,
+      "gravel_recall": 0.8371511101722717,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22678016126155853,
+      "gravel_IoU": 0.5561527609825134,
+      "gravel_recall": 0.789650022983551,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2508918344974518,
+      "gravel_IoU": 0.5921909213066101,
+      "gravel_recall": 0.9019854664802551,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22617626190185547,
+      "gravel_IoU": 0.4802493453025818,
+      "gravel_recall": 0.8651353120803833,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25136658549308777,
+      "gravel_IoU": 0.6071816682815552,
+      "gravel_recall": 0.8280813097953796,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22840501368045807,
+      "gravel_IoU": 0.5151379108428955,
+      "gravel_recall": 0.805351197719574,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24658280611038208,
+      "gravel_IoU": 0.643964946269989,
+      "gravel_recall": 0.7876569032669067,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22619016468524933,
+      "gravel_IoU": 0.5682874321937561,
+      "gravel_recall": 0.7332688570022583,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 14,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2628493905067444,
+      "gravel_IoU": 0.6529800891876221,
+      "gravel_recall": 0.7911718487739563,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.237869530916214,
+      "gravel_IoU": 0.5812948346138,
+      "gravel_recall": 0.7501919865608215,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25551560521125793,
+      "gravel_IoU": 0.634527862071991,
+      "gravel_recall": 0.7745682597160339,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23235154151916504,
+      "gravel_IoU": 0.5671914219856262,
+      "gravel_recall": 0.7238006591796875,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2444312572479248,
+      "gravel_IoU": 0.6279121041297913,
+      "gravel_recall": 0.8020620942115784,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21788917481899261,
+      "gravel_IoU": 0.5325371026992798,
+      "gravel_recall": 0.7520653605461121,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.26221728324890137,
+      "gravel_IoU": 0.6531970500946045,
+      "gravel_recall": 0.816861629486084,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23787416517734528,
+      "gravel_IoU": 0.5742601752281189,
+      "gravel_recall": 0.7770553231239319,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.250192791223526,
+      "gravel_IoU": 0.6560794115066528,
+      "gravel_recall": 0.8119544982910156,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22643297910690308,
+      "gravel_IoU": 0.581462562084198,
+      "gravel_recall": 0.7647029757499695,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25172489881515503,
+      "gravel_IoU": 0.6313014030456543,
+      "gravel_recall": 0.835560142993927,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22480988502502441,
+      "gravel_IoU": 0.5422333478927612,
+      "gravel_recall": 0.7942017316818237,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25298789143562317,
+      "gravel_IoU": 0.6423397064208984,
+      "gravel_recall": 0.8436899185180664,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2258012443780899,
+      "gravel_IoU": 0.5496347546577454,
+      "gravel_recall": 0.8091842532157898,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 42,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2567038834095001,
+      "gravel_IoU": 0.6438635587692261,
+      "gravel_recall": 0.8141889572143555,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23161157965660095,
+      "gravel_IoU": 0.5589184761047363,
+      "gravel_recall": 0.7718623876571655,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.11285192519426346,
+      "gravel_IoU": 0.3582993149757385,
+      "gravel_recall": 0.5294363498687744,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.10267388075590134,
+      "gravel_IoU": 0.22795836627483368,
+      "gravel_recall": 0.2863248288631439,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.12553003430366516,
+      "gravel_IoU": 0.3811516761779785,
+      "gravel_recall": 0.5169395208358765,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.11436894536018372,
+      "gravel_IoU": 0.2901412844657898,
+      "gravel_recall": 0.36647549271583557,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1365431696176529,
+      "gravel_IoU": 0.42501118779182434,
+      "gravel_recall": 0.825571596622467,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.12699395418167114,
+      "gravel_IoU": 0.33686602115631104,
+      "gravel_recall": 0.7709193825721741,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 4,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.13453315198421478,
+      "gravel_IoU": 0.45381960272789,
+      "gravel_recall": 0.7418292760848999,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1270192563533783,
+      "gravel_IoU": 0.3789688050746918,
+      "gravel_recall": 0.5984919667243958,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1377405822277069,
+      "gravel_IoU": 0.42775052785873413,
+      "gravel_recall": 0.6217644214630127,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1249697282910347,
+      "gravel_IoU": 0.33194464445114136,
+      "gravel_recall": 0.4621332585811615,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1467675268650055,
+      "gravel_IoU": 0.4594968855381012,
+      "gravel_recall": 0.65924471616745,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13439536094665527,
+      "gravel_IoU": 0.35405266284942627,
+      "gravel_recall": 0.46869000792503357,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 7,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15351612865924835,
+      "gravel_IoU": 0.45783087611198425,
+      "gravel_recall": 0.6618247628211975,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14513519406318665,
+      "gravel_IoU": 0.38228994607925415,
+      "gravel_recall": 0.5579129457473755,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14327329397201538,
+      "gravel_IoU": 0.39528679847717285,
+      "gravel_recall": 0.5368205904960632,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13709916174411774,
+      "gravel_IoU": 0.3112061321735382,
+      "gravel_recall": 0.40594765543937683,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 9,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.154409259557724,
+      "gravel_IoU": 0.42319563031196594,
+      "gravel_recall": 0.5788852572441101,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14449848234653473,
+      "gravel_IoU": 0.33270353078842163,
+      "gravel_recall": 0.4370267689228058,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14860348403453827,
+      "gravel_IoU": 0.46461108326911926,
+      "gravel_recall": 0.7310180068016052,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14005006849765778,
+      "gravel_IoU": 0.3955117464065552,
+      "gravel_recall": 0.6318427920341492,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1529034674167633,
+      "gravel_IoU": 0.4652276039123535,
+      "gravel_recall": 0.6727659702301025,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14351622760295868,
+      "gravel_IoU": 0.39297544956207275,
+      "gravel_recall": 0.5696972608566284,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1534283608198166,
+      "gravel_IoU": 0.4553060531616211,
+      "gravel_recall": 0.7260271310806274,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1448369026184082,
+      "gravel_IoU": 0.3879771828651428,
+      "gravel_recall": 0.6471948623657227,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15280336141586304,
+      "gravel_IoU": 0.444048136472702,
+      "gravel_recall": 0.6353024244308472,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14609088003635406,
+      "gravel_IoU": 0.36415019631385803,
+      "gravel_recall": 0.5161446928977966,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 14,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15482333302497864,
+      "gravel_IoU": 0.4685143530368805,
+      "gravel_recall": 0.6837054491043091,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14850673079490662,
+      "gravel_IoU": 0.3991025984287262,
+      "gravel_recall": 0.5639464855194092,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15393172204494476,
+      "gravel_IoU": 0.4169304370880127,
+      "gravel_recall": 0.5588470101356506,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.147246852517128,
+      "gravel_IoU": 0.34956562519073486,
+      "gravel_recall": 0.464103639125824,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15410834550857544,
+      "gravel_IoU": 0.43026211857795715,
+      "gravel_recall": 0.5841966271400452,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14423631131649017,
+      "gravel_IoU": 0.3534841537475586,
+      "gravel_recall": 0.46008047461509705,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15155307948589325,
+      "gravel_IoU": 0.42739027738571167,
+      "gravel_recall": 0.5409277677536011,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14529524743556976,
+      "gravel_IoU": 0.3362261950969696,
+      "gravel_recall": 0.4041444957256317,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1533147394657135,
+      "gravel_IoU": 0.4538344442844391,
+      "gravel_recall": 0.6539109945297241,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14427421987056732,
+      "gravel_IoU": 0.3900521397590637,
+      "gravel_recall": 0.5753290057182312,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 19,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1553785800933838,
+      "gravel_IoU": 0.4637257754802704,
+      "gravel_recall": 0.6956520676612854,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14560328423976898,
+      "gravel_IoU": 0.3976559042930603,
+      "gravel_recall": 0.5991238951683044,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15073759853839874,
+      "gravel_IoU": 0.4476943910121918,
+      "gravel_recall": 0.6530603766441345,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14380939304828644,
+      "gravel_IoU": 0.37638214230537415,
+      "gravel_recall": 0.5211069583892822,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 21,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15782049298286438,
+      "gravel_IoU": 0.40768709778785706,
+      "gravel_recall": 0.5547839999198914,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14842480421066284,
+      "gravel_IoU": 0.3376668393611908,
+      "gravel_recall": 0.45139142870903015,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.149573415517807,
+      "gravel_IoU": 0.45587193965911865,
+      "gravel_recall": 0.7743741273880005,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14246723055839539,
+      "gravel_IoU": 0.39416733384132385,
+      "gravel_recall": 0.6510595679283142,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 23,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15714062750339508,
+      "gravel_IoU": 0.4530216157436371,
+      "gravel_recall": 0.6127176284790039,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14978469908237457,
+      "gravel_IoU": 0.36437445878982544,
+      "gravel_recall": 0.46458199620246887,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 24,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.151261106133461,
+      "gravel_IoU": 0.43911290168762207,
+      "gravel_recall": 0.5784976482391357,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14333173632621765,
+      "gravel_IoU": 0.3541150987148285,
+      "gravel_recall": 0.4421592354774475,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 25,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15084142982959747,
+      "gravel_IoU": 0.4660537838935852,
+      "gravel_recall": 0.7276818752288818,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1408059000968933,
+      "gravel_IoU": 0.39413532614707947,
+      "gravel_recall": 0.6204826831817627,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 26,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15364843606948853,
+      "gravel_IoU": 0.4584333002567291,
+      "gravel_recall": 0.6621516346931458,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14608442783355713,
+      "gravel_IoU": 0.3837027847766876,
+      "gravel_recall": 0.5335046648979187,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 27,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15617609024047852,
+      "gravel_IoU": 0.46468448638916016,
+      "gravel_recall": 0.7011029720306396,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14738935232162476,
+      "gravel_IoU": 0.39200079441070557,
+      "gravel_recall": 0.5612407922744751,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 42,
+    "epoch": 28,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15445543825626373,
+      "gravel_IoU": 0.463099867105484,
+      "gravel_recall": 0.7317144870758057,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14662860333919525,
+      "gravel_IoU": 0.39393115043640137,
+      "gravel_recall": 0.6110149621963501,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.17188340425491333,
+      "gravel_IoU": 0.5462114214897156,
+      "gravel_recall": 0.8659122586250305,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.15583866834640503,
+      "gravel_IoU": 0.40734460949897766,
+      "gravel_recall": 0.8523275256156921,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.20817206799983978,
+      "gravel_IoU": 0.6070693135261536,
+      "gravel_recall": 0.7645227313041687,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.18991367518901825,
+      "gravel_IoU": 0.5079218745231628,
+      "gravel_recall": 0.7283977270126343,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.214299276471138,
+      "gravel_IoU": 0.596603274345398,
+      "gravel_recall": 0.8510866761207581,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.19768676161766052,
+      "gravel_IoU": 0.5076931118965149,
+      "gravel_recall": 0.8062288761138916,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2274290919303894,
+      "gravel_IoU": 0.6477056741714478,
+      "gravel_recall": 0.7969450354576111,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20992310345172882,
+      "gravel_IoU": 0.5589746236801147,
+      "gravel_recall": 0.7302876710891724,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.23838451504707336,
+      "gravel_IoU": 0.5674847960472107,
+      "gravel_recall": 0.7111929655075073,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21737267076969147,
+      "gravel_IoU": 0.4842723309993744,
+      "gravel_recall": 0.6253221035003662,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.23878517746925354,
+      "gravel_IoU": 0.6100190281867981,
+      "gravel_recall": 0.8249338865280151,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21940359473228455,
+      "gravel_IoU": 0.5101322531700134,
+      "gravel_recall": 0.7687017321586609,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 7,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24082620441913605,
+      "gravel_IoU": 0.6711573600769043,
+      "gravel_recall": 0.8111604452133179,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22319652140140533,
+      "gravel_IoU": 0.598222553730011,
+      "gravel_recall": 0.768348753452301,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 8,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2530987858772278,
+      "gravel_IoU": 0.6285374760627747,
+      "gravel_recall": 0.8561654686927795,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23707200586795807,
+      "gravel_IoU": 0.5379519462585449,
+      "gravel_recall": 0.8045544624328613,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 9,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2559046447277069,
+      "gravel_IoU": 0.6339176893234253,
+      "gravel_recall": 0.774357259273529,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23819954693317413,
+      "gravel_IoU": 0.5585203766822815,
+      "gravel_recall": 0.7078717350959778,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24535855650901794,
+      "gravel_IoU": 0.6115632653236389,
+      "gravel_recall": 0.9070641398429871,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2297312319278717,
+      "gravel_IoU": 0.507509171962738,
+      "gravel_recall": 0.8700961470603943,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24442049860954285,
+      "gravel_IoU": 0.6302013993263245,
+      "gravel_recall": 0.8921332359313965,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22462885081768036,
+      "gravel_IoU": 0.5319075584411621,
+      "gravel_recall": 0.8562600016593933,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25147536396980286,
+      "gravel_IoU": 0.5646607279777527,
+      "gravel_recall": 0.8301481604576111,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2293272167444229,
+      "gravel_IoU": 0.46782952547073364,
+      "gravel_recall": 0.8160096406936646,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25116828083992004,
+      "gravel_IoU": 0.6505173444747925,
+      "gravel_recall": 0.8410336971282959,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23419593274593353,
+      "gravel_IoU": 0.5613483190536499,
+      "gravel_recall": 0.7997711300849915,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 14,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.264057457447052,
+      "gravel_IoU": 0.6493971943855286,
+      "gravel_recall": 0.8630584478378296,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.24747927486896515,
+      "gravel_IoU": 0.567905843257904,
+      "gravel_recall": 0.8180824518203735,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2625797986984253,
+      "gravel_IoU": 0.6439902782440186,
+      "gravel_recall": 0.8107149600982666,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.24540728330612183,
+      "gravel_IoU": 0.5701606869697571,
+      "gravel_recall": 0.7720115780830383,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.249252051115036,
+      "gravel_IoU": 0.633529782295227,
+      "gravel_recall": 0.7996092438697815,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22926616668701172,
+      "gravel_IoU": 0.5433802604675293,
+      "gravel_recall": 0.7519575953483582,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25511273741722107,
+      "gravel_IoU": 0.6095265746116638,
+      "gravel_recall": 0.8435911536216736,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23651602864265442,
+      "gravel_IoU": 0.52854984998703,
+      "gravel_recall": 0.8022881150245667,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2569834589958191,
+      "gravel_IoU": 0.6121101975440979,
+      "gravel_recall": 0.886663556098938,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23495230078697205,
+      "gravel_IoU": 0.5199752449989319,
+      "gravel_recall": 0.8567310571670532,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25421154499053955,
+      "gravel_IoU": 0.6382983922958374,
+      "gravel_recall": 0.8499075174331665,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23178961873054504,
+      "gravel_IoU": 0.5561000108718872,
+      "gravel_recall": 0.8055837750434875,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25283002853393555,
+      "gravel_IoU": 0.6386505365371704,
+      "gravel_recall": 0.8381176590919495,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23284560441970825,
+      "gravel_IoU": 0.5515605807304382,
+      "gravel_recall": 0.7919319868087769,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 42,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25854870676994324,
+      "gravel_IoU": 0.6271729469299316,
+      "gravel_recall": 0.7977549433708191,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.24370840191841125,
+      "gravel_IoU": 0.5478144288063049,
+      "gravel_recall": 0.7579760551452637,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.18684156239032745,
+      "gravel_IoU": 0.5063241124153137,
+      "gravel_recall": 0.7943218350410461,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1667865812778473,
+      "gravel_IoU": 0.37930387258529663,
+      "gravel_recall": 0.740784227848053,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2018001228570938,
+      "gravel_IoU": 0.49666884541511536,
+      "gravel_recall": 0.7982032895088196,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.186636820435524,
+      "gravel_IoU": 0.3989209234714508,
+      "gravel_recall": 0.7566292881965637,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22752141952514648,
+      "gravel_IoU": 0.602880597114563,
+      "gravel_recall": 0.8524616360664368,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2076597362756729,
+      "gravel_IoU": 0.4956530034542084,
+      "gravel_recall": 0.8069071173667908,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22811084985733032,
+      "gravel_IoU": 0.5899471044540405,
+      "gravel_recall": 0.7018502950668335,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20641902089118958,
+      "gravel_IoU": 0.5284333229064941,
+      "gravel_recall": 0.7005640864372253,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24525783956050873,
+      "gravel_IoU": 0.5306099057197571,
+      "gravel_recall": 0.8367677927017212,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22692276537418365,
+      "gravel_IoU": 0.4241402745246887,
+      "gravel_recall": 0.7893320918083191,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24766574800014496,
+      "gravel_IoU": 0.5511502027511597,
+      "gravel_recall": 0.6044754981994629,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22989128530025482,
+      "gravel_IoU": 0.5069511532783508,
+      "gravel_recall": 0.5746093392372131,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 7,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24653206765651703,
+      "gravel_IoU": 0.6184630990028381,
+      "gravel_recall": 0.8648927807807922,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2268875688314438,
+      "gravel_IoU": 0.5238972902297974,
+      "gravel_recall": 0.8136589527130127,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 8,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2555376887321472,
+      "gravel_IoU": 0.6388571858406067,
+      "gravel_recall": 0.8363937139511108,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23391836881637573,
+      "gravel_IoU": 0.5600197911262512,
+      "gravel_recall": 0.794244647026062,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 9,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24465863406658173,
+      "gravel_IoU": 0.6006988883018494,
+      "gravel_recall": 0.8108207583427429,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2213107943534851,
+      "gravel_IoU": 0.5249443650245667,
+      "gravel_recall": 0.7571490406990051,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 10,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2563648521900177,
+      "gravel_IoU": 0.598310649394989,
+      "gravel_recall": 0.7449374794960022,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2361537665128708,
+      "gravel_IoU": 0.5217428207397461,
+      "gravel_recall": 0.6735042929649353,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25342756509780884,
+      "gravel_IoU": 0.5945869088172913,
+      "gravel_recall": 0.8622736930847168,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2311093807220459,
+      "gravel_IoU": 0.5080842971801758,
+      "gravel_recall": 0.8137252330780029,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25280824303627014,
+      "gravel_IoU": 0.6183071136474609,
+      "gravel_recall": 0.8195939660072327,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23084837198257446,
+      "gravel_IoU": 0.5359047651290894,
+      "gravel_recall": 0.7632713913917542,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25531867146492004,
+      "gravel_IoU": 0.5964459776878357,
+      "gravel_recall": 0.9078971743583679,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23002028465270996,
+      "gravel_IoU": 0.4958532750606537,
+      "gravel_recall": 0.8696295022964478,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 14,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24913857877254486,
+      "gravel_IoU": 0.641120970249176,
+      "gravel_recall": 0.8537711501121521,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22876286506652832,
+      "gravel_IoU": 0.5599406361579895,
+      "gravel_recall": 0.816275417804718,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2536873519420624,
+      "gravel_IoU": 0.6643975973129272,
+      "gravel_recall": 0.8168213963508606,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2288782000541687,
+      "gravel_IoU": 0.589599072933197,
+      "gravel_recall": 0.7712031602859497,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25541597604751587,
+      "gravel_IoU": 0.6213937401771545,
+      "gravel_recall": 0.8748587369918823,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23302674293518066,
+      "gravel_IoU": 0.5263403058052063,
+      "gravel_recall": 0.8371251225471497,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 17,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.25921058654785156,
+      "gravel_IoU": 0.6356027126312256,
+      "gravel_recall": 0.8143484592437744,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23505891859531403,
+      "gravel_IoU": 0.556330680847168,
+      "gravel_recall": 0.7578083276748657,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2533210515975952,
+      "gravel_IoU": 0.665878176689148,
+      "gravel_recall": 0.8539682030677795,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23256342113018036,
+      "gravel_IoU": 0.5897231101989746,
+      "gravel_recall": 0.8075234889984131,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25260141491889954,
+      "gravel_IoU": 0.6329964399337769,
+      "gravel_recall": 0.8756017684936523,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22797125577926636,
+      "gravel_IoU": 0.5517193078994751,
+      "gravel_recall": 0.8216423988342285,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2530360817909241,
+      "gravel_IoU": 0.6517729163169861,
+      "gravel_recall": 0.8399144411087036,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23242680728435516,
+      "gravel_IoU": 0.5690258145332336,
+      "gravel_recall": 0.7971103191375732,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2577623426914215,
+      "gravel_IoU": 0.6196363568305969,
+      "gravel_recall": 0.8578614592552185,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2362503856420517,
+      "gravel_IoU": 0.5246366858482361,
+      "gravel_recall": 0.8302002549171448,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2434694766998291,
+      "gravel_IoU": 0.5906752347946167,
+      "gravel_recall": 0.8986363410949707,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2220967710018158,
+      "gravel_IoU": 0.5001590251922607,
+      "gravel_recall": 0.8586472868919373,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 23,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25407665967941284,
+      "gravel_IoU": 0.645488977432251,
+      "gravel_recall": 0.8408716320991516,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23389585316181183,
+      "gravel_IoU": 0.5665007829666138,
+      "gravel_recall": 0.7871047258377075,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 43,
+    "epoch": 24,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24803143739700317,
+      "gravel_IoU": 0.6434973478317261,
+      "gravel_recall": 0.7991893291473389,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22808077931404114,
+      "gravel_IoU": 0.5669996738433838,
+      "gravel_recall": 0.7496405243873596,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.11127034574747086,
+      "gravel_IoU": 0.4112281799316406,
+      "gravel_recall": 0.725883424282074,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1027597114443779,
+      "gravel_IoU": 0.3444666862487793,
+      "gravel_recall": 0.5914705395698547,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.12668150663375854,
+      "gravel_IoU": 0.42402520775794983,
+      "gravel_recall": 0.6124712824821472,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.12061115354299545,
+      "gravel_IoU": 0.34255972504615784,
+      "gravel_recall": 0.4727000296115875,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 3,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1256101131439209,
+      "gravel_IoU": 0.3887173533439636,
+      "gravel_recall": 0.8259317278862,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.11857999116182327,
+      "gravel_IoU": 0.3222006559371948,
+      "gravel_recall": 0.7307684421539307,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.13424929976463318,
+      "gravel_IoU": 0.3822733461856842,
+      "gravel_recall": 0.6531561613082886,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.12407799065113068,
+      "gravel_IoU": 0.31667858362197876,
+      "gravel_recall": 0.5932409763336182,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.14426185190677643,
+      "gravel_IoU": 0.46315914392471313,
+      "gravel_recall": 0.7277212142944336,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1375206708908081,
+      "gravel_IoU": 0.38310685753822327,
+      "gravel_recall": 0.5808603763580322,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 6,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1400138884782791,
+      "gravel_IoU": 0.42217710614204407,
+      "gravel_recall": 0.6599089503288269,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1336926370859146,
+      "gravel_IoU": 0.35494464635849,
+      "gravel_recall": 0.548940122127533,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 7,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15097925066947937,
+      "gravel_IoU": 0.43692705035209656,
+      "gravel_recall": 0.7897201776504517,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1458785980939865,
+      "gravel_IoU": 0.3677331805229187,
+      "gravel_recall": 0.701187252998352,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1465572714805603,
+      "gravel_IoU": 0.4535594880580902,
+      "gravel_recall": 0.7331753969192505,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14194251596927643,
+      "gravel_IoU": 0.38749757409095764,
+      "gravel_recall": 0.5681120753288269,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 9,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14944611489772797,
+      "gravel_IoU": 0.43582233786582947,
+      "gravel_recall": 0.5595413446426392,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14063335955142975,
+      "gravel_IoU": 0.33946093916893005,
+      "gravel_recall": 0.4156928062438965,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14980323612689972,
+      "gravel_IoU": 0.4149319529533386,
+      "gravel_recall": 0.5255832076072693,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13879944384098053,
+      "gravel_IoU": 0.3330289125442505,
+      "gravel_recall": 0.4064708352088928,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 11,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15141382813453674,
+      "gravel_IoU": 0.4667374789714813,
+      "gravel_recall": 0.7370328903198242,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14546915888786316,
+      "gravel_IoU": 0.3984438478946686,
+      "gravel_recall": 0.6220176815986633,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 12,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15420040488243103,
+      "gravel_IoU": 0.4570589065551758,
+      "gravel_recall": 0.7492440938949585,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14759992063045502,
+      "gravel_IoU": 0.38220709562301636,
+      "gravel_recall": 0.6515223383903503,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 13,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15505626797676086,
+      "gravel_IoU": 0.47117844223976135,
+      "gravel_recall": 0.8131791353225708,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14866691827774048,
+      "gravel_IoU": 0.4012901484966278,
+      "gravel_recall": 0.7029553055763245,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 14,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15412551164627075,
+      "gravel_IoU": 0.4808254539966583,
+      "gravel_recall": 0.7402268052101135,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1454857885837555,
+      "gravel_IoU": 0.4052218198776245,
+      "gravel_recall": 0.5969638228416443,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 15,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15562933683395386,
+      "gravel_IoU": 0.4736941158771515,
+      "gravel_recall": 0.7594060897827148,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14844968914985657,
+      "gravel_IoU": 0.4068717062473297,
+      "gravel_recall": 0.6442834138870239,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 16,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1577887386083603,
+      "gravel_IoU": 0.4631109833717346,
+      "gravel_recall": 0.679037868976593,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.15153537690639496,
+      "gravel_IoU": 0.392470121383667,
+      "gravel_recall": 0.5691223740577698,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 17,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.16126100718975067,
+      "gravel_IoU": 0.4704381227493286,
+      "gravel_recall": 0.7101503610610962,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.15264834463596344,
+      "gravel_IoU": 0.39484909176826477,
+      "gravel_recall": 0.582581102848053,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14794811606407166,
+      "gravel_IoU": 0.4717295169830322,
+      "gravel_recall": 0.6682226061820984,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1397731453180313,
+      "gravel_IoU": 0.38836389780044556,
+      "gravel_recall": 0.5219919681549072,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15474779903888702,
+      "gravel_IoU": 0.47000330686569214,
+      "gravel_recall": 0.7015942335128784,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14813388884067535,
+      "gravel_IoU": 0.4010663628578186,
+      "gravel_recall": 0.6033201813697815,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1483941525220871,
+      "gravel_IoU": 0.4677274525165558,
+      "gravel_recall": 0.7569299936294556,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14073362946510315,
+      "gravel_IoU": 0.39884957671165466,
+      "gravel_recall": 0.6292073130607605,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15584389865398407,
+      "gravel_IoU": 0.468290239572525,
+      "gravel_recall": 0.7711772322654724,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14839386940002441,
+      "gravel_IoU": 0.3986438512802124,
+      "gravel_recall": 0.6565684676170349,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15573835372924805,
+      "gravel_IoU": 0.46157798171043396,
+      "gravel_recall": 0.7339314222335815,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14699234068393707,
+      "gravel_IoU": 0.39040905237197876,
+      "gravel_recall": 0.6224135756492615,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 23,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15151599049568176,
+      "gravel_IoU": 0.4558970332145691,
+      "gravel_recall": 0.6861231327056885,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.143423393368721,
+      "gravel_IoU": 0.3717779815196991,
+      "gravel_recall": 0.5257235765457153,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 43,
+    "epoch": 24,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14963461458683014,
+      "gravel_IoU": 0.4669649004936218,
+      "gravel_recall": 0.6693308353424072,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14329813420772552,
+      "gravel_IoU": 0.39831164479255676,
+      "gravel_recall": 0.565937876701355,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.18752415478229523,
+      "gravel_IoU": 0.4867487847805023,
+      "gravel_recall": 0.7866425514221191,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1671745628118515,
+      "gravel_IoU": 0.34990835189819336,
+      "gravel_recall": 0.749296247959137,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1966003030538559,
+      "gravel_IoU": 0.5282154083251953,
+      "gravel_recall": 0.752938985824585,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.18265581130981445,
+      "gravel_IoU": 0.4230211675167084,
+      "gravel_recall": 0.7135971784591675,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22750180959701538,
+      "gravel_IoU": 0.5696836709976196,
+      "gravel_recall": 0.8719446063041687,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20966941118240356,
+      "gravel_IoU": 0.44840508699417114,
+      "gravel_recall": 0.8345794081687927,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 4,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.22249266505241394,
+      "gravel_IoU": 0.5932834148406982,
+      "gravel_recall": 0.7150623798370361,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20761753618717194,
+      "gravel_IoU": 0.5336143970489502,
+      "gravel_recall": 0.6921578645706177,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2361300140619278,
+      "gravel_IoU": 0.5159483551979065,
+      "gravel_recall": 0.8520358800888062,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21498489379882812,
+      "gravel_IoU": 0.4056091904640198,
+      "gravel_recall": 0.8003255128860474,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 6,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.23154371976852417,
+      "gravel_IoU": 0.5443418025970459,
+      "gravel_recall": 0.6090043187141418,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2168591171503067,
+      "gravel_IoU": 0.4906979203224182,
+      "gravel_recall": 0.5679701566696167,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 7,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.23374328017234802,
+      "gravel_IoU": 0.5956294536590576,
+      "gravel_recall": 0.8482476472854614,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21639825403690338,
+      "gravel_IoU": 0.5029323697090149,
+      "gravel_recall": 0.8052517175674438,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 8,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.26016512513160706,
+      "gravel_IoU": 0.6563036441802979,
+      "gravel_recall": 0.833483099937439,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2419102042913437,
+      "gravel_IoU": 0.5854140520095825,
+      "gravel_recall": 0.7886216640472412,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 9,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2477571666240692,
+      "gravel_IoU": 0.6155539751052856,
+      "gravel_recall": 0.771294116973877,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22520413994789124,
+      "gravel_IoU": 0.551276683807373,
+      "gravel_recall": 0.6891362071037292,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2415516972541809,
+      "gravel_IoU": 0.6180551052093506,
+      "gravel_recall": 0.7804086804389954,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2286757081747055,
+      "gravel_IoU": 0.5417299866676331,
+      "gravel_recall": 0.7126887440681458,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24915438890457153,
+      "gravel_IoU": 0.6121829748153687,
+      "gravel_recall": 0.8551158308982849,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22984927892684937,
+      "gravel_IoU": 0.5181949734687805,
+      "gravel_recall": 0.8072655200958252,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25415486097335815,
+      "gravel_IoU": 0.6121251583099365,
+      "gravel_recall": 0.8385941386222839,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23604780435562134,
+      "gravel_IoU": 0.5250365138053894,
+      "gravel_recall": 0.7733388543128967,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24748149514198303,
+      "gravel_IoU": 0.5931762456893921,
+      "gravel_recall": 0.8944995403289795,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22353848814964294,
+      "gravel_IoU": 0.5038607120513916,
+      "gravel_recall": 0.8516185879707336,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 14,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24674442410469055,
+      "gravel_IoU": 0.6269033551216125,
+      "gravel_recall": 0.8279882669448853,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2276850789785385,
+      "gravel_IoU": 0.5441948771476746,
+      "gravel_recall": 0.7891570329666138,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 43,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25280335545539856,
+      "gravel_IoU": 0.6501430869102478,
+      "gravel_recall": 0.8498982787132263,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23481671512126923,
+      "gravel_IoU": 0.582706868648529,
+      "gravel_recall": 0.8058953881263733,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.19204403460025787,
+      "gravel_IoU": 0.5651875734329224,
+      "gravel_recall": 0.7029320597648621,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.17426326870918274,
+      "gravel_IoU": 0.4601247012615204,
+      "gravel_recall": 0.6366139650344849,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.21439598500728607,
+      "gravel_IoU": 0.6355254054069519,
+      "gravel_recall": 0.7984137535095215,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.19506780803203583,
+      "gravel_IoU": 0.5414124131202698,
+      "gravel_recall": 0.7378669381141663,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.21996349096298218,
+      "gravel_IoU": 0.5720480680465698,
+      "gravel_recall": 0.7618553638458252,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20208939909934998,
+      "gravel_IoU": 0.48777085542678833,
+      "gravel_recall": 0.7011429071426392,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.23660296201705933,
+      "gravel_IoU": 0.5995711088180542,
+      "gravel_recall": 0.6799280643463135,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21244052052497864,
+      "gravel_IoU": 0.5259990096092224,
+      "gravel_recall": 0.5998133420944214,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.242946594953537,
+      "gravel_IoU": 0.641566276550293,
+      "gravel_recall": 0.7429824471473694,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2196459174156189,
+      "gravel_IoU": 0.578980028629303,
+      "gravel_recall": 0.7132909297943115,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24538245797157288,
+      "gravel_IoU": 0.6104962825775146,
+      "gravel_recall": 0.8211286664009094,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22554773092269897,
+      "gravel_IoU": 0.514342188835144,
+      "gravel_recall": 0.7891945838928223,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 7,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2451319396495819,
+      "gravel_IoU": 0.602763831615448,
+      "gravel_recall": 0.8162281513214111,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22549104690551758,
+      "gravel_IoU": 0.5042872428894043,
+      "gravel_recall": 0.7750473618507385,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.23978859186172485,
+      "gravel_IoU": 0.5656542181968689,
+      "gravel_recall": 0.8218204379081726,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21916817128658295,
+      "gravel_IoU": 0.4627052843570709,
+      "gravel_recall": 0.783672034740448,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 9,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24443402886390686,
+      "gravel_IoU": 0.5981043577194214,
+      "gravel_recall": 0.782927930355072,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2205059826374054,
+      "gravel_IoU": 0.5020285248756409,
+      "gravel_recall": 0.7335814237594604,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 10,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2500162720680237,
+      "gravel_IoU": 0.6049737334251404,
+      "gravel_recall": 0.7230121493339539,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2324974685907364,
+      "gravel_IoU": 0.5280385613441467,
+      "gravel_recall": 0.6950522661209106,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24696001410484314,
+      "gravel_IoU": 0.647200882434845,
+      "gravel_recall": 0.8220005035400391,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2268134206533432,
+      "gravel_IoU": 0.5645728707313538,
+      "gravel_recall": 0.7702089548110962,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 12,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.251947283744812,
+      "gravel_IoU": 0.6304292678833008,
+      "gravel_recall": 0.8085631132125854,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22929596900939941,
+      "gravel_IoU": 0.5401812791824341,
+      "gravel_recall": 0.7590116858482361,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2495492398738861,
+      "gravel_IoU": 0.575190007686615,
+      "gravel_recall": 0.881675660610199,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2252521514892578,
+      "gravel_IoU": 0.4667930006980896,
+      "gravel_recall": 0.8503103256225586,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 14,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2553376853466034,
+      "gravel_IoU": 0.6529868245124817,
+      "gravel_recall": 0.8109140396118164,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2348986268043518,
+      "gravel_IoU": 0.5660190582275391,
+      "gravel_recall": 0.7710563540458679,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 15,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2554485499858856,
+      "gravel_IoU": 0.6256819367408752,
+      "gravel_recall": 0.8092727065086365,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22885741293430328,
+      "gravel_IoU": 0.5229992866516113,
+      "gravel_recall": 0.7492889761924744,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2502859830856323,
+      "gravel_IoU": 0.5831202864646912,
+      "gravel_recall": 0.8523948788642883,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2277257740497589,
+      "gravel_IoU": 0.472650408744812,
+      "gravel_recall": 0.8083050847053528,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24642221629619598,
+      "gravel_IoU": 0.5958203673362732,
+      "gravel_recall": 0.8522716760635376,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22570006549358368,
+      "gravel_IoU": 0.4887405037879944,
+      "gravel_recall": 0.8176752924919128,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25209853053092957,
+      "gravel_IoU": 0.5480955839157104,
+      "gravel_recall": 0.8691696524620056,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22924162447452545,
+      "gravel_IoU": 0.44291171431541443,
+      "gravel_recall": 0.8445625305175781,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25121578574180603,
+      "gravel_IoU": 0.6382721662521362,
+      "gravel_recall": 0.8085561394691467,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22574646770954132,
+      "gravel_IoU": 0.5499669909477234,
+      "gravel_recall": 0.7595441341400146,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.24704650044441223,
+      "gravel_IoU": 0.6237307190895081,
+      "gravel_recall": 0.8302690982818604,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22367160022258759,
+      "gravel_IoU": 0.5277205109596252,
+      "gravel_recall": 0.7675027251243591,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2471514344215393,
+      "gravel_IoU": 0.6266760230064392,
+      "gravel_recall": 0.835365355014801,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22471162676811218,
+      "gravel_IoU": 0.5234056115150452,
+      "gravel_recall": 0.7857292294502258,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M1_RGB",
+    "seed": 44,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2531120479106903,
+      "gravel_IoU": 0.6194170713424683,
+      "gravel_recall": 0.8440836071968079,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23237824440002441,
+      "gravel_IoU": 0.5171545147895813,
+      "gravel_recall": 0.7975779175758362,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.10188181698322296,
+      "gravel_IoU": 0.32118114829063416,
+      "gravel_recall": 0.4536187946796417,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.09635714441537857,
+      "gravel_IoU": 0.205556258559227,
+      "gravel_recall": 0.24888351559638977,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.12021481245756149,
+      "gravel_IoU": 0.18905767798423767,
+      "gravel_recall": 0.20597824454307556,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1146634891629219,
+      "gravel_IoU": 0.14258652925491333,
+      "gravel_recall": 0.15334373712539673,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.13488708436489105,
+      "gravel_IoU": 0.3438417315483093,
+      "gravel_recall": 0.48690328001976013,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1273551881313324,
+      "gravel_IoU": 0.288532555103302,
+      "gravel_recall": 0.40686190128326416,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.14026106894016266,
+      "gravel_IoU": 0.4410926401615143,
+      "gravel_recall": 0.6217927932739258,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13073872029781342,
+      "gravel_IoU": 0.3324548006057739,
+      "gravel_recall": 0.4331795871257782,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.14724388718605042,
+      "gravel_IoU": 0.47177985310554504,
+      "gravel_recall": 0.7741851210594177,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13666370511054993,
+      "gravel_IoU": 0.39104384183883667,
+      "gravel_recall": 0.6592268943786621,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15092025697231293,
+      "gravel_IoU": 0.47441962361335754,
+      "gravel_recall": 0.6730087399482727,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13897228240966797,
+      "gravel_IoU": 0.3689762055873871,
+      "gravel_recall": 0.4918612241744995,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 7,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1483083814382553,
+      "gravel_IoU": 0.4070526361465454,
+      "gravel_recall": 0.5473394989967346,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13923341035842896,
+      "gravel_IoU": 0.31304627656936646,
+      "gravel_recall": 0.3979456424713135,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1467854082584381,
+      "gravel_IoU": 0.40453803539276123,
+      "gravel_recall": 0.5708085298538208,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13910962641239166,
+      "gravel_IoU": 0.32816293835639954,
+      "gravel_recall": 0.44714444875717163,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 9,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14616777002811432,
+      "gravel_IoU": 0.4451664686203003,
+      "gravel_recall": 0.6101839542388916,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1374209225177765,
+      "gravel_IoU": 0.3462947905063629,
+      "gravel_recall": 0.44628626108169556,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1485738605260849,
+      "gravel_IoU": 0.4541761875152588,
+      "gravel_recall": 0.6748918890953064,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1400308758020401,
+      "gravel_IoU": 0.3660222887992859,
+      "gravel_recall": 0.5144321918487549,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 11,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14431925117969513,
+      "gravel_IoU": 0.4684412479400635,
+      "gravel_recall": 0.7282567024230957,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.13648749887943268,
+      "gravel_IoU": 0.3952578008174896,
+      "gravel_recall": 0.6079879403114319,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 12,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.15292300283908844,
+      "gravel_IoU": 0.45839887857437134,
+      "gravel_recall": 0.7044723033905029,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14476071298122406,
+      "gravel_IoU": 0.3717932105064392,
+      "gravel_recall": 0.5374010801315308,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 13,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14983686804771423,
+      "gravel_IoU": 0.4649849534034729,
+      "gravel_recall": 0.8114011287689209,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14306803047657013,
+      "gravel_IoU": 0.3978480398654938,
+      "gravel_recall": 0.7095608115196228,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 14,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1512393355369568,
+      "gravel_IoU": 0.46724116802215576,
+      "gravel_recall": 0.7207198143005371,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14525100588798523,
+      "gravel_IoU": 0.38370946049690247,
+      "gravel_recall": 0.5377204418182373,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1498183310031891,
+      "gravel_IoU": 0.4670770466327667,
+      "gravel_recall": 0.68059903383255,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14159655570983887,
+      "gravel_IoU": 0.3862442374229431,
+      "gravel_recall": 0.5270668864250183,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1502208560705185,
+      "gravel_IoU": 0.45993462204933167,
+      "gravel_recall": 0.6633839011192322,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14313721656799316,
+      "gravel_IoU": 0.3800707161426544,
+      "gravel_recall": 0.5142328143119812,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.14796549081802368,
+      "gravel_IoU": 0.4767799973487854,
+      "gravel_recall": 0.7588127851486206,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1377415955066681,
+      "gravel_IoU": 0.4003210663795471,
+      "gravel_recall": 0.6207547783851624,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 18,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.1545567810535431,
+      "gravel_IoU": 0.4696364402770996,
+      "gravel_recall": 0.7004369497299194,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.147610604763031,
+      "gravel_IoU": 0.3903713822364807,
+      "gravel_recall": 0.5372021198272705,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 19,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1521841585636139,
+      "gravel_IoU": 0.4651484191417694,
+      "gravel_recall": 0.6520543694496155,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14382968842983246,
+      "gravel_IoU": 0.3896608054637909,
+      "gravel_recall": 0.5257567167282104,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15217597782611847,
+      "gravel_IoU": 0.4535399079322815,
+      "gravel_recall": 0.6636514663696289,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1446865350008011,
+      "gravel_IoU": 0.37632015347480774,
+      "gravel_recall": 0.5242509841918945,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15115030109882355,
+      "gravel_IoU": 0.4517066478729248,
+      "gravel_recall": 0.6398248076438904,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14299970865249634,
+      "gravel_IoU": 0.3621826767921448,
+      "gravel_recall": 0.4815957844257355,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1524168848991394,
+      "gravel_IoU": 0.47405940294265747,
+      "gravel_recall": 0.7338740825653076,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14634926617145538,
+      "gravel_IoU": 0.4022761583328247,
+      "gravel_recall": 0.6282564997673035,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 23,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.1520528495311737,
+      "gravel_IoU": 0.47349628806114197,
+      "gravel_recall": 0.724606990814209,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14478303492069244,
+      "gravel_IoU": 0.3985822796821594,
+      "gravel_recall": 0.583819568157196,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 24,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15299798548221588,
+      "gravel_IoU": 0.46750181913375854,
+      "gravel_recall": 0.7255281209945679,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1472335010766983,
+      "gravel_IoU": 0.39414867758750916,
+      "gravel_recall": 0.5833588242530823,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M2_LiDAR",
+    "seed": 44,
+    "epoch": 25,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.15105369687080383,
+      "gravel_IoU": 0.44171977043151855,
+      "gravel_recall": 0.6211356520652771,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.14455202221870422,
+      "gravel_IoU": 0.3736237585544586,
+      "gravel_recall": 0.5211610794067383,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 1,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.18803058564662933,
+      "gravel_IoU": 0.5669295787811279,
+      "gravel_recall": 0.7980512976646423,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.17130868136882782,
+      "gravel_IoU": 0.4470268189907074,
+      "gravel_recall": 0.7359886765480042,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 2,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2035641372203827,
+      "gravel_IoU": 0.6145027279853821,
+      "gravel_recall": 0.8129209280014038,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.18507394194602966,
+      "gravel_IoU": 0.5099444389343262,
+      "gravel_recall": 0.7731428146362305,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 3,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.21668773889541626,
+      "gravel_IoU": 0.5261641144752502,
+      "gravel_recall": 0.7328068017959595,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.1989375650882721,
+      "gravel_IoU": 0.43245893716812134,
+      "gravel_recall": 0.6694777011871338,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 4,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.22910937666893005,
+      "gravel_IoU": 0.5924599766731262,
+      "gravel_recall": 0.7362062335014343,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.20545946061611176,
+      "gravel_IoU": 0.5026991963386536,
+      "gravel_recall": 0.665191650390625,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 5,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.23872143030166626,
+      "gravel_IoU": 0.6167104840278625,
+      "gravel_recall": 0.7018036246299744,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.21725155413150787,
+      "gravel_IoU": 0.5520466566085815,
+      "gravel_recall": 0.6598047018051147,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 6,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2476499229669571,
+      "gravel_IoU": 0.5876569747924805,
+      "gravel_recall": 0.851954996585846,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22887152433395386,
+      "gravel_IoU": 0.4897836148738861,
+      "gravel_recall": 0.8024290204048157,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 7,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.24781502783298492,
+      "gravel_IoU": 0.6143779158592224,
+      "gravel_recall": 0.8000843524932861,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2313145101070404,
+      "gravel_IoU": 0.5319270491600037,
+      "gravel_recall": 0.7320074439048767,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 8,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.23754826188087463,
+      "gravel_IoU": 0.5878621935844421,
+      "gravel_recall": 0.8145937323570251,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2193823605775833,
+      "gravel_IoU": 0.5034546852111816,
+      "gravel_recall": 0.773216962814331,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 9,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.25002703070640564,
+      "gravel_IoU": 0.5847644805908203,
+      "gravel_recall": 0.847671389579773,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.22853988409042358,
+      "gravel_IoU": 0.4861353933811188,
+      "gravel_recall": 0.7969210743904114,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 10,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2490999698638916,
+      "gravel_IoU": 0.6098101139068604,
+      "gravel_recall": 0.769995391368866,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23015516996383667,
+      "gravel_IoU": 0.5316216945648193,
+      "gravel_recall": 0.7271665930747986,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 11,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2509913742542267,
+      "gravel_IoU": 0.6039701104164124,
+      "gravel_recall": 0.8185737729072571,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23046404123306274,
+      "gravel_IoU": 0.5240317583084106,
+      "gravel_recall": 0.762653112411499,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 12,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25028371810913086,
+      "gravel_IoU": 0.6069303154945374,
+      "gravel_recall": 0.8604512810707092,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2322615534067154,
+      "gravel_IoU": 0.50832200050354,
+      "gravel_recall": 0.8155761957168579,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 13,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.2544914484024048,
+      "gravel_IoU": 0.5752648711204529,
+      "gravel_recall": 0.8885936141014099,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2379780113697052,
+      "gravel_IoU": 0.4838393032550812,
+      "gravel_recall": 0.8430631160736084,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 14,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.26252514123916626,
+      "gravel_IoU": 0.6446712613105774,
+      "gravel_recall": 0.8683499097824097,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.24649246037006378,
+      "gravel_IoU": 0.556799590587616,
+      "gravel_recall": 0.8307956457138062,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 15,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2603459060192108,
+      "gravel_IoU": 0.6452755928039551,
+      "gravel_recall": 0.8374079465866089,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.242793008685112,
+      "gravel_IoU": 0.5616462230682373,
+      "gravel_recall": 0.7638233304023743,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 16,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2551148235797882,
+      "gravel_IoU": 0.6415463089942932,
+      "gravel_recall": 0.8399266600608826,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2346723973751068,
+      "gravel_IoU": 0.5562408566474915,
+      "gravel_recall": 0.7811111807823181,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 17,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2550256550312042,
+      "gravel_IoU": 0.6024495363235474,
+      "gravel_recall": 0.8745777010917664,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23665982484817505,
+      "gravel_IoU": 0.5140197277069092,
+      "gravel_recall": 0.8265520334243774,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 18,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2610272765159607,
+      "gravel_IoU": 0.6307682394981384,
+      "gravel_recall": 0.8348845839500427,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23830239474773407,
+      "gravel_IoU": 0.5566842555999756,
+      "gravel_recall": 0.7767847180366516,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 19,
+    "best": true,
+    "all_pixels": {
+      "mIoU_present": 0.26404324173927307,
+      "gravel_IoU": 0.6310738325119019,
+      "gravel_recall": 0.837356448173523,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.24455706775188446,
+      "gravel_IoU": 0.5434728264808655,
+      "gravel_recall": 0.7964057326316833,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 20,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.26047179102897644,
+      "gravel_IoU": 0.6269455552101135,
+      "gravel_recall": 0.812658429145813,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2424474060535431,
+      "gravel_IoU": 0.5493124723434448,
+      "gravel_recall": 0.73798006772995,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 21,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2561550438404083,
+      "gravel_IoU": 0.6308152675628662,
+      "gravel_recall": 0.8595970273017883,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23576116561889648,
+      "gravel_IoU": 0.5394819974899292,
+      "gravel_recall": 0.816656231880188,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 22,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25747233629226685,
+      "gravel_IoU": 0.6394766569137573,
+      "gravel_recall": 0.8389918804168701,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23920251429080963,
+      "gravel_IoU": 0.5610147714614868,
+      "gravel_recall": 0.7675588130950928,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 23,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2542212903499603,
+      "gravel_IoU": 0.6401562094688416,
+      "gravel_recall": 0.8566389679908752,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23568861186504364,
+      "gravel_IoU": 0.565769612789154,
+      "gravel_recall": 0.7997584342956543,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 24,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25264665484428406,
+      "gravel_IoU": 0.628089964389801,
+      "gravel_recall": 0.8340736627578735,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2342476099729538,
+      "gravel_IoU": 0.5400862097740173,
+      "gravel_recall": 0.7919583320617676,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 25,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.25412875413894653,
+      "gravel_IoU": 0.574537456035614,
+      "gravel_recall": 0.8711334466934204,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.23373651504516602,
+      "gravel_IoU": 0.4770306646823883,
+      "gravel_recall": 0.8412073254585266,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  },
+  {
+    "model": "M3_fusion",
+    "seed": 44,
+    "epoch": 26,
+    "best": false,
+    "all_pixels": {
+      "mIoU_present": 0.2540009021759033,
+      "gravel_IoU": 0.6372916102409363,
+      "gravel_recall": 0.8594585657119751,
+      "gravel_pixels": 10729745,
+      "labeled_pixels": 115329665
+    },
+    "lidar_covered": {
+      "mIoU_present": 0.2365526258945465,
+      "gravel_IoU": 0.549153745174408,
+      "gravel_recall": 0.8111770749092102,
+      "gravel_pixels": 2050863,
+      "labeled_pixels": 40361577
+    }
+  }
+]

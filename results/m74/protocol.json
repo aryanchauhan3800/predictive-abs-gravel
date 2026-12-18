@@ -1,0 +1,756 @@
+{
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "numpy": "2.1.3",
+  "platform": "x86_64",
+  "weights": {
+    "m63_backup_sha256": "d35e9b6e33c6b91a8528584d0073782026a1326c266255009bf341f54738df4f",
+    "lock": "4126914e265247b7852bf64b5014e085afaefd24069512262da2f4c94f871964",
+    "checkpoint_hashes": {
+      "no_memory_42": "eab89c4274c20d5e49b34a2226255006b9343d5d94c9de1b570aaa45b65b66b6",
+      "M62_terrain_42": "0d13eeac8fa23e0030e6222eb4f9f2ca5299ac14b9a6071371e0832dd49249c8",
+      "M63_adaptive_42": "a792d86a9083f8734ce43559dae80b0afc5eb7a364f96539d490c0ca5c783c21",
+      "no_memory_43": "eab0c06b73d3ef7afff328e727b98d7e114bb385e0e5715adfdb22498b6cb34f",
+      "M62_terrain_43": "f18300d243d71d4cd1f558727051d7d647e626d86abe38c9d0e45684fc2ec5a0",
+      "M63_adaptive_43": "f2e428e72d4b33c18cdd991f4312001ef60fba28216e9cab062d50d4d75cddda",
+      "no_memory_44": "0715386a7d8ecbb36b8237396137028cf313753cf6944ee50ca90c769fbe120d",
+      "M62_terrain_44": "fd505d831ce1161db919de559755c667123d793a94eb035c31b6c0f69fe6ea1a",
+      "M63_adaptive_44": "96a2db0821a54c632e7f0e22a039b73ba891a748051b055589e1a8a74d06c698"
+    },
+    "provenance_m5": {
+      "source_sha256": "abb1a696be47bc0336a051bd6d6f82eacce155026f152ffdbdabe578ff4c655a",
+      "m5_signature": "49bd441797a50c4de06f44626c3b83528574c49e6454d58ae2080c518dfbcd4e",
+      "checkpoint_sha256": {
+        "B2_direct_42": "82cc40abc601310d8c557e5299d6a6502535e6e2c5102dec09f13d75c267ccba",
+        "M5_residual_42": "7cda2dceb84036c93d9c732cd66317545aab03e84f96809456688395608e2e3a",
+        "B2_direct_43": "fae51a1d0aca0064dcc1784d960447e1fdb5151b6672941394967e6617affd7f",
+        "M5_residual_43": "896b8ce1a11b6d427f4208b8bbf61f7fad06cc1e33056445de92bde47cdd7c8b",
+        "B2_direct_44": "608180fbc216f740f0f81b356a1fc4021cb2ae9d706594a608e9058538c8c5ca",
+        "M5_residual_44": "65c3d49d973092aa45f34a3814c30b63b93d2de547db43cfa87c738c96b4da36"
+      },
+      "prior": {
+        "weights": [
+          0.8743807900781084,
+          0.5807712568253973,
+          0.7307152969026962,
+          0.4936254622267503,
+          0.4158018684514807,
+          -0.22254781396981965,
+          -0.11157981931740521,
+          -0.21758781739866084,
+          -0.1811976514433341,
+          -0.14604035097410106,
+          0.010600656871040823,
+          0.0009524050587695535,
+          -0.023103025694282076,
+          -0.014187213027526267,
+          0.058827633835460906
+        ],
+        "lookup": [
+          0.7591252907300747,
+          0.5016896602324694,
+          0.49236453149256265,
+          0.40574197796529915,
+          0.3943561212204595
+        ],
+        "center": 0.6017426710964328
+      },
+      "old_route_seeds": {
+        "prior": 1101,
+        "train": 2202,
+        "val": 3303,
+        "cal": 4404,
+        "test": 5505
+      },
+      "perception": {
+        "backup_sha256": "2c38918fd7465ff829e5f095a5e02206c562c924c64f53acf584030b3c229f11",
+        "counts": {
+          "2022-08-30_siegertsbrunn_feldwege": [
+            [
+              [
+                179821,
+                2374,
+                389,
+                1077,
+                1031
+              ],
+              [
+                8153,
+                752929,
+                19892,
+                36301,
+                3679
+              ],
+              [
+                4099,
+                9837,
+                160539,
+                48123,
+                14077
+              ],
+              [
+                1368,
+                37288,
+                19182,
+                959157,
+                385461
+              ]
+            ],
+            [
+              [
+                178912,
+                3345,
+                62,
+                994,
+                1379
+              ],
+              [
+                8907,
+                754168,
+                12764,
+                40811,
+                4304
+              ],
+              [
+                4572,
+                10902,
+                173489,
+                41478,
+                6234
+              ],
+              [
+                1217,
+                31704,
+                24069,
+                943748,
+                401718
+              ]
+            ],
+            [
+              [
+                175385,
+                7139,
+                111,
+                950,
+                1107
+              ],
+              [
+                6160,
+                742754,
+                27342,
+                36539,
+                8159
+              ],
+              [
+                5050,
+                8301,
+                170114,
+                45080,
+                8130
+              ],
+              [
+                1551,
+                29392,
+                25496,
+                920064,
+                425953
+              ]
+            ]
+          ],
+          "2022-09-14_garching_uebungsplatz": [
+            [
+              [
+                186862,
+                3547,
+                147,
+                1202,
+                798
+              ],
+              [
+                1246,
+                486904,
+                792,
+                65285,
+                2761
+              ],
+              [
+                287,
+                2,
+                624,
+                354,
+                68
+              ],
+              [
+                10423,
+                110417,
+                530,
+                1007384,
+                209981
+              ]
+            ],
+            [
+              [
+                185116,
+                4052,
+                17,
+                1943,
+                1428
+              ],
+              [
+                1173,
+                475972,
+                104,
+                77266,
+                2473
+              ],
+              [
+                189,
+                82,
+                293,
+                739,
+                32
+              ],
+              [
+                9159,
+                90680,
+                122,
+                1043473,
+                195301
+              ]
+            ],
+            [
+              [
+                187441,
+                2976,
+                35,
+                1439,
+                665
+              ],
+              [
+                1254,
+                474712,
+                252,
+                78317,
+                2453
+              ],
+              [
+                238,
+                35,
+                584,
+                434,
+                44
+              ],
+              [
+                10514,
+                96279,
+                549,
+                983154,
+                248239
+              ]
+            ]
+          ],
+          "2022-09-21_garching_uebungsplatz_2": [
+            [
+              [
+                64645,
+                0,
+                0,
+                251,
+                230
+              ],
+              [
+                56,
+                406093,
+                4450,
+                69069,
+                4388
+              ],
+              [
+                571,
+                18893,
+                1944,
+                32737,
+                4025
+              ],
+              [
+                1083,
+                73250,
+                1279,
+                851035,
+                215860
+              ]
+            ],
+            [
+              [
+                64317,
+                76,
+                0,
+                310,
+                423
+              ],
+              [
+                45,
+                398375,
+                14915,
+                67051,
+                3670
+              ],
+              [
+                500,
+                13131,
+                6623,
+                33457,
+                4459
+              ],
+              [
+                888,
+                63912,
+                2688,
+                864396,
+                210623
+              ]
+            ],
+            [
+              [
+                64608,
+                1,
+                1,
+                211,
+                305
+              ],
+              [
+                194,
+                392719,
+                17329,
+                69100,
+                4714
+              ],
+              [
+                569,
+                12974,
+                4196,
+                35324,
+                5107
+              ],
+              [
+                1377,
+                64774,
+                3089,
+                815011,
+                258256
+              ]
+            ]
+          ],
+          "2023-03-02_garching": [
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5191,
+                139765,
+                4166,
+                12766,
+                4063
+              ],
+              [
+                30,
+                12372,
+                2518,
+                15829,
+                201
+              ],
+              [
+                842,
+                61844,
+                10193,
+                275124,
+                22676
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                11939,
+                125555,
+                10868,
+                12333,
+                5256
+              ],
+              [
+                22,
+                9922,
+                3563,
+                17147,
+                296
+              ],
+              [
+                3187,
+                46871,
+                32073,
+                262552,
+                25996
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                17008,
+                126763,
+                3422,
+                15184,
+                3574
+              ],
+              [
+                153,
+                8778,
+                3991,
+                17875,
+                153
+              ],
+              [
+                4781,
+                55455,
+                21110,
+                260291,
+                29042
+              ]
+            ]
+          ],
+          "2023-03-03_garching_2": [
+            [
+              [
+                164539,
+                0,
+                18,
+                832,
+                516
+              ],
+              [
+                8975,
+                339365,
+                6924,
+                36523,
+                3772
+              ],
+              [
+                3322,
+                68859,
+                9554,
+                66916,
+                3662
+              ],
+              [
+                8995,
+                197386,
+                28950,
+                1042810,
+                159876
+              ]
+            ],
+            [
+              [
+                164600,
+                0,
+                17,
+                584,
+                704
+              ],
+              [
+                17355,
+                306671,
+                10422,
+                49498,
+                11613
+              ],
+              [
+                2166,
+                59923,
+                13950,
+                70968,
+                5306
+              ],
+              [
+                7646,
+                129629,
+                50762,
+                1065532,
+                184448
+              ]
+            ],
+            [
+              [
+                164654,
+                0,
+                34,
+                438,
+                779
+              ],
+              [
+                19269,
+                305406,
+                11056,
+                52605,
+                7223
+              ],
+              [
+                3719,
+                65705,
+                7859,
+                69989,
+                5041
+              ],
+              [
+                10022,
+                163371,
+                48065,
+                1051427,
+                165132
+              ]
+            ]
+          ]
+        },
+        "groups": {
+          "development": [
+            "2023-03-03_garching_2"
+          ],
+          "evaluation": [
+            "2022-08-30_siegertsbrunn_feldwege"
+          ],
+          "fit": [
+            "2022-09-14_garching_uebungsplatz",
+            "2022-09-21_garching_uebungsplatz_2",
+            "2023-03-02_garching"
+          ]
+        },
+        "label_ids": [
+          23,
+          24,
+          31,
+          50
+        ],
+        "labels": [
+          "asphalt",
+          "gravel",
+          "soil",
+          "low_grass"
+        ],
+        "model": "CurrentMLP",
+        "program": "c9d5ecad14eb57332a83ef6e029042cd7a08ac435ffd646ee00339a4d3922cb1",
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "source_hashes": {
+          "counts_CurrentMLP_42.npz": "9b6c3f536104c31ea7e46f237e35611125e806ce5f70a56c012ec6440ef15951",
+          "counts_CurrentMLP_43.npz": "b70c5a72de9121e9c95aee567b576b803810958fa07d2f1e3daccc253f44af51",
+          "counts_CurrentMLP_44.npz": "a57f8d3ddb3ea927031adec09e07e8b4f0affdab0555a2f51e46ebbba2987a07"
+        },
+        "source_split": "M4.1 validation"
+      },
+      "parameters_sha256": "4f43ad78287ca810ede16bc6fac2d7283c0d8fd0ddb923ac0967fa4715b40e0e"
+    },
+    "used_streams": {
+      "archive": 63131,
+      "train": 63233,
+      "val": 63337,
+      "test": 63443,
+      "gate_train_standard": 63500,
+      "gate_train_stable": 63501,
+      "gate_train_independent": 63502,
+      "gate_train_resurfaced": 63503,
+      "gate_val_standard": 63600,
+      "gate_val_stable": 63601,
+      "gate_val_independent": 63602,
+      "gate_val_resurfaced": 63603
+    },
+    "arrays_sha256": "f16199abb8b9c762f21d1bd40207806fc02f4bc3b07bcb92108247f7062c9ad8"
+  },
+  "sensor_bank": {
+    "archive_sha256": "4fa2bbd3cacc1bc9fab24cd885a5c685f88f32ed4e8071e9e35242119e2faa6c",
+    "checkpoint_sha256": {
+      "42": "34123130b9904aba82c0fd8bbf348cceee8a1b994ad615f586034b38e39c6035",
+      "43": "fba2e5e013d6283c7c2e36dd1987553f23edcafcbad56702b2a329ea0402b250",
+      "44": "e36c895109d7ad386a9904794f69099c5523258e08ea6c0700cb16d2ee260ac1"
+    },
+    "group_counts": [
+      14590,
+      22808,
+      11542,
+      38682
+    ],
+    "bank_sha256": "b074a1b439fcc6e5d7c1a0f4880f2b77b21c909436df150c6246b6e1f51501cc",
+    "group_key": "ab03f3461982c726cee3ca31a9d92b125d0b478ea28d5cb753962907a9e61e23"
+  },
+  "actions": [
+    [
+      35,
+      0.85
+    ],
+    [
+      15,
+      0.45
+    ],
+    [
+      15,
+      0.85
+    ],
+    [
+      35,
+      0.45
+    ],
+    [
+      55,
+      0.45
+    ],
+    [
+      55,
+      0.85
+    ]
+  ],
+  "fit_stream": 1274101,
+  "validation_stream": 1274201,
+  "fit_blocks": 8,
+  "validation_blocks": 4,
+  "decision_fields": [
+    "offset_est_m",
+    "mu_hat",
+    "action_index",
+    "lead_ms",
+    "gain",
+    "est_stop_change_cm",
+    "est_slip_change_pp",
+    "prob_over10"
+  ],
+  "contrasts": [
+    [
+      "ABS",
+      "stop_cm"
+    ],
+    [
+      "ABS",
+      "peak_slip_pp"
+    ],
+    [
+      "M63",
+      "stop_cm"
+    ],
+    [
+      "M63",
+      "long_pp"
+    ],
+    [
+      "risk_off",
+      "long_pp"
+    ]
+  ],
+  "bootstrap_draws": 10000,
+  "variant_by_case": {
+    "delay20": 6,
+    "slow_lag": 3
+  },
+  "script": "2eebe14c6ccfa4097cd5b11749f5480b20919351f42252eaddc5a24cde9c6bae",
+  "plant": "9bd8145af851f9eb6d9f1824043ca6ebdee52172d4384660f16158b3341fec38",
+  "blocks": 16,
+  "per_block": 128,
+  "first_stream": 1274301,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "fields": [
+    "road",
+    "entry_m",
+    "first",
+    "negative",
+    "looseness",
+    "wetness",
+    "asphalt_mu",
+    "gravel_mu",
+    "edge_m",
+    "gap_2",
+    "mu_2",
+    "gap_5",
+    "mu_5",
+    "gap_10",
+    "mu_10",
+    "pair_strength",
+    "prior_vote",
+    "pair_count",
+    "adjacent_grip_diff",
+    "grip_model_sd",
+    "past_matches",
+    "history_sd",
+    "weather_cue"
+  ],
+  "outputs": [
+    "stop_m",
+    "stop_s",
+    "peak_slip",
+    "high_slip_s",
+    "near_lock_s",
+    "max_yaw_deg_s",
+    "max_lateral_m",
+    "max_heading_deg",
+    "mean_slip",
+    "distance_to_1mps_m",
+    "edge_time_s",
+    "response_025g_s",
+    "preview_update_s",
+    "peak_decel_mps2"
+  ],
+  "cases": [
+    "standard",
+    "stable",
+    "independent",
+    "resurfaced",
+    "independent_draws",
+    "cold_start",
+    "asphalt",
+    "delay20",
+    "slow_lag",
+    "early_edge",
+    "late_edge",
+    "step_check"
+  ],
+  "methods": [
+    "ABS",
+    "M63",
+    "preview_2m",
+    "preview_10m",
+    "fixed",
+    "risk_off",
+    "risk_fixed",
+    "M74"
+  ],
+  "input_axes": [
+    "event",
+    "vision_seed",
+    "field"
+  ],
+  "output_axes": [
+    "event",
+    "vision_seed",
+    "method",
+    "metric"
+  ],
+  "primary": "Five planned comparisons of M7.4, equal-weight material conditions. Paired road bootstrap with Bonferroni intervals.",
+  "policy_sha256": "2d5de2df1bbc8bdf2166afa4e998866f6ebdb8236a03148633e545747dc7cfc4"
+}

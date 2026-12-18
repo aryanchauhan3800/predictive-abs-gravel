@@ -1,0 +1,2 @@
+program,dataset,seeds,max_epochs,patience,primary
+c9d5ecad14eb57332a83ef6e029042cd7a08ac435ffd646ee00339a4d3922cb1,49e3ab13a5b2352e0a59a370b36a93ab051258935aa55b3d25f4e12c9e274a19,"(42, 43, 44)",50,7,"AlignedTransformer minus MatchedTransformer, all valid pixels, gravel IoU pp"

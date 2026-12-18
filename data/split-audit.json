@@ -1,0 +1,60 @@
+{
+  "train": {
+    "frames": 7712,
+    "recordings": 23,
+    "median_seconds": 3.935147377,
+    "metres_40_60_kmh": [
+      43.72385974444444,
+      65.58578961666666
+    ],
+    "five_frames_all_gaps_under_0.5s": 1,
+    "five_frames_all_gaps_under_1s": 6,
+    "five_frames_all_gaps_under_2s": 132
+  },
+  "val": {
+    "frames": 960,
+    "recordings": 8,
+    "median_seconds": 3.804160118,
+    "metres_40_60_kmh": [
+      42.268445755555554,
+      63.402668633333334
+    ],
+    "five_frames_all_gaps_under_0.5s": 0,
+    "five_frames_all_gaps_under_1s": 0,
+    "five_frames_all_gaps_under_2s": 11
+  },
+  "shared_recordings": 8,
+  "val_with_train_within_1s": 25,
+  "minimum_gap_seconds": 0.102827462,
+  "revised_counts": {
+    "train": 4769,
+    "test": 1649,
+    "val": 2254
+  },
+  "revised_recordings": {
+    "2022-07-22_flight": "train",
+    "2022-07-27_hoehenkirchner_forst": "train",
+    "2022-08-18_putzbrunn_feldwege": "test",
+    "2022-08-30_siegertsbrunn_feldwege": "val",
+    "2022-09-14_garching_uebungsplatz": "val",
+    "2022-09-21_garching_uebungsplatz_2": "val",
+    "2022-10-12_solalinden_waldwege": "test",
+    "2022-10-14_hohenbrunn_feldwege_waldwege": "train",
+    "2022-11-04_campus_rain": "test",
+    "2022-11-11_aying": "train",
+    "2022-11-29_campus_rain_2": "test",
+    "2022-12-07_aying_hills": "train",
+    "2023-01-20_aying_mangfall_2": "train",
+    "2023-01-20_campus_snow": "test",
+    "2023-02-13_touareg_neuperlach": "train",
+    "2023-02-23_campus_roads": "test",
+    "2023-03-02_garching": "val",
+    "2023-03-03_garching_2": "val",
+    "2023-04-05_flight_with_tiguan": "train",
+    "2023-04-20_campus": "test",
+    "2023-05-15_neubiberg_rain": "train",
+    "2023-05-17_neubiberg_sunny": "train",
+    "2023-05-24_neubiberg_cloudy": "train"
+  },
+  "revised_overlap": 0
+}

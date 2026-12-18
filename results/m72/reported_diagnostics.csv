@@ -1,0 +1,5 @@
+standard_case_reference,adaptive_over_10cm_farther_pct,half_step_shift_cm,split_grip_yaw_change_deg_s
+reactive_ABS,10.98,-0.008,0.0051
+Audi_inspired,0.67,-0.001,-0.0027
+no_previous_visits,0.64,0.015,-0.0027
+fixed_memory,0.21,0.011,0.0003

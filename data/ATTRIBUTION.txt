@@ -1,0 +1,4 @@
+GOOSE subset — Peter Mortimer, Raphael Hagmanns, Miguel Granero, Thorsten Luettel, Janko Petereit and Hans-Joachim Wuensche.
+The GOOSE Dataset for Perception in Unstructured Environments, ICRA 2024. https://arxiv.org/abs/2310.16788
+Source: https://goose-dataset.de/docs/setup/  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Changes: original 2D and 3D train and validation ZIPs split into 128 MiB parts, plus checksums, Python reader and paired manifest. One known mismatched frame omitted from manifest. No sensor file edits.

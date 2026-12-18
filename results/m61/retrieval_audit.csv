@@ -1,0 +1,5 @@
+method,query_offset_m,gravel_entries,entries_with_match,entry_coverage_pct,entries_with_gravel_match,entries_with_asphalt_match,entries_with_matches_but_no_gravel,total_matches,gravel_matches,asphalt_matches,other_matches,gravel_match_pct,asphalt_match_pct
+distance,0,933,863,92.497,642,480,221,1618,967,651,0,59.765,40.235
+distance,10,933,830,88.96,827,4,3,1522,1510,4,8,99.212,0.263
+distance,-10,933,857,91.854,3,856,854,1641,3,1637,1,0.183,99.756
+same_prediction_then_distance,0,933,766,82.101,765,1,1,1258,1257,1,0,99.921,0.079

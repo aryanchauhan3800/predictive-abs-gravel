@@ -1,0 +1,14 @@
+method,seeds,gravel_IoU_percent,aligned_transformer_minus_method_pp
+AlignedGRU,3,66.557557,0.012553
+AlignedMean,3,65.864478,0.705632
+AlignedTransformer,3,66.57011,0.0
+CurrentMLP,3,66.680717,-0.110607
+GRU,3,66.523645,0.046465
+M3_archive,3,65.499476,1.070634
+M3_raw,3,65.652076,0.918034
+MatchedTransformer,3,66.546826,0.023284
+Mean,3,63.41751,3.1526
+RemoveWarp,3,66.577083,-0.006973
+RepeatCurrent,3,66.582703,-0.012592
+ReverseHistory,3,66.569482,0.000628
+Transformer,3,66.41768,0.15243
